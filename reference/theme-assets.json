@@ -1,0 +1,95 @@
+{
+  "urls": [
+    "url(\"/core/misc/throbber-active.svg\")  <- .ajax-progress-throbber .throbber",
+    "url(\"/core/misc/loading-small.svg\")  <- .ajax-progress-fullscreen",
+    "url(\"/modules/contrib/back_to_top/backtotop.png\")  <- #backtotop",
+    "url(\"/modules/contrib/back_to_top/backtotop2x.png\")  <- ",
+    "url(\"../fonts/glyphicons-halflings-regular.woff2\")  <- ",
+    "url(\"../fonts/glyphicons-halflings-regular.woff\")  <- ",
+    "url(\"../fonts/glyphicons-halflings-regular.ttf\")  <- ",
+    "url(\"https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i&display=swap\")  <- ",
+    "url(\"https://fonts.googleapis.com/css?family=Roboto+Condensed:300,300i,400,400i,700,700i&display=swap\")  <- ",
+    "url(\"/themes/custom/sathyabama/images/sb_top-button.svg\")  <- #backtotop",
+    "url(\"/themes/custom/sathyabama/images/sb_button-arrow-2.svg\")  <- .view-more-right a",
+    "url(\"/themes/custom/sathyabama/images/sb_button-arrow-1.svg\")  <- .view-more-right-btn a",
+    "url(\"/themes/custom/sathyabama/images/sb_link.svg\")  <- .region-content article a",
+    "url(\"/themes/custom/sathyabama/images/sb_button-arrow-2.svg\")  <- .view-profile a",
+    "url(\"/themes/custom/sathyabama/images/sb_plus.png\")  <- .faq-wrp .content-wrp .ui-accordion-header",
+    "url(\"/themes/custom/sathyabama/images/sb_minus.png\")  <- .faq-wrp .content-wrp .ui-accordion-header.active",
+    "url(\"/themes/custom/sathyabama/images/whatsapp_wht.png\")  <- .mob-sticky-btm .col-wrp.whatsapp-btm a",
+    "url(\"/themes/custom/sathyabama/images/sb_email.png\")  <- .mob-sticky-btm .col-wrp.admission a",
+    "url(\"/themes/custom/sathyabama/images/sb_call.png\")  <- .mob-sticky-btm .col-wrp.phone a",
+    "url(\"/themes/custom/sathyabama/images/sb_button-arrow-1.svg\")  <- .content-front-top .region-contentfronttop .degree-search-block form .form-actio",
+    "url(\"/themes/custom/sathyabama/images/sb_button-arrow-1.svg\")  <- .gallery-block-wrp .gallery-wrp .card .back .back-content .explore a",
+    "url(\"/themes/custom/sathyabama/images/sb_social-2.png\")  <- .connect-wrp .col .social a",
+    "url(\"/themes/custom/sathyabama/images/sb_slide-arrowright.png\")  <- aside .left-sidebar ul li a",
+    "url(\"/themes/custom/sathyabama/images/whatsapp.png\")  <- .whatsapp .title a::before",
+    "url(\"/themes/custom/sathyabama/images/closeicon.png\")  <- .sticky-form h2.block-title.expand",
+    "url(\"/themes/custom/sathyabama/images/sb_social-1.svg\")  <- .top-header .social a",
+    "url(\"/themes/custom/sathyabama/images/sb_drop-2.svg\")  <- header .header-wrp ul li a span.caret",
+    "url(\"/themes/custom/sathyabama/images/sb_button-arrow-2.svg\")  <- .page-node-type-school-pages article .school-detailed .program-offered-wrp .rows",
+    "url(\"/themes/custom/sathyabama/images/sb_button-arrow-2.svg\")  <- .page-node-type-school-pages article .school-detailed .tabs .paragraph .right .f",
+    "url(\"/themes/custom/sathyabama/images/sb_plus.png\")  <- .page-node-type-school-pages article .school-detailed .accordian-wrp .ui-accordi",
+    "url(\"/themes/custom/sathyabama/images/sb_minus.png\")  <- .page-node-type-school-pages article .school-detailed .accordian-wrp .ui-accordi",
+    "url(\"/themes/custom/sathyabama/images/sb_call.png\")  <- .page-node-type-school-pages article .school-detailed .dean-info .paragraph .con",
+    "url(\"/themes/custom/sathyabama/images/sb_email.png\")  <- .page-node-type-school-pages article .school-detailed .dean-info .paragraph .con",
+    "url(\"/themes/custom/sathyabama/images/sb_plus.png\")  <- .faq .faq-question",
+    "url(\"/themes/custom/sathyabama/images/sb_minus.png\")  <- .faq .faq-question.faq-qa-visible",
+    "url(\"/themes/custom/sathyabama/images/logo.jpg\")  <- .exam-result-wrp .exam-header-wrp .logo-wrp",
+    "url(\"/themes/custom/sathyabama/images/download.png\")  <- .exam-result-wrp .action .pdf a",
+    "url(\"/themes/custom/sathyabama/images/c_print.svg\")  <- .exam-result-wrp .action .print a",
+    "url(\"/themes/custom/sathyabama/images/sb_scrol-downcolor.png\")  <- .path-student .content-wrp .ui-accordion-header::after",
+    "url(\"/themes/custom/sathyabama/images/refresh.png\")  <- .path-student .subjects-search_form a#edit-reset::before",
+    "url(\"/themes/custom/sathyabama/images/sb_plus.png\")  <- .course-feedbackform h2.block-title::after",
+    "url(\"/themes/custom/sathyabama/images/s_course-materials-detail.png\")  <- .page-node-type-course-materials .course-file-wrapper .content-wrp .file-icon",
+    "url(\"/themes/custom/sathyabama/images/sb_search.svg\")  <- .path-events .view-events .view-filters .form-type-textfield input#edit-title",
+    "url(\"/themes/custom/sathyabama/images/s_faculty_border.svg\")  <- .path-faculty .view-content .views-row",
+    "url(\"/themes/custom/sathyabama/images/maintenance.png\")  <- .maintenance-page .main-container section.col-sm-12::before",
+    "url(\"/themes/custom/sathyabama/images/home.png\")  <- li.breadcrumb__home a",
+    "url(\"/themes/custom/sathyabama/images/help.png\")  <- .path-search .region-content form.search-form a#edit-help-link",
+    "url(\"/themes/custom/sathyabama/images/flash.png\")  <- .latest-news-ticker .view-header h2",
+    "url(\"/themes/custom/sathyabama/images/chat_icon.png\")  <- div#chat-bot-launcher-button",
+    "url(\"https://collectcdn.com/logo-classic.png\")  <- #chat-bot-bar .chat-bot-bar-avatar.chat-bot-bar-avatar-classic",
+    "url(\"https://collectcdn.com/logo-classic.png\")  <- #chat-bot-launcher-container.chat-bot-launcher-enabled .chat-bot-launcher-button"
+  ],
+  "footerLogo": {
+    "src": "https://www.sathyabama.ac.in/themes/custom/sathyabama/logo.svg",
+    "w": 300,
+    "h": 67
+  },
+  "footerBottomHTML": "\n          <div class=\"region region-footerbottom\">\n    <section id=\"block-copyrights\" class=\"settings-tray-editable block block-block-content block-block-content991933a5-12eb-4cd3-8dbf-a2eb1bbb67ee clearfix\" data-drupal-settingstray=\"editable\">\n  \n    \n\n      \n            <div class=\"field field--name-body field--type-text-with-summary field--label-hidden field--item\"><div class=\"copyrights container\"><div class=\"copyscape col\"><p><strong>Last Updated: December,2026 &nbsp; | &nbsp;</strong><a href=\"https://whatsapp.com/channel/0029VaLK6a1GufIqtuMpI43r\"><strong>JOIN SATHYABAMA WHATSAPP CHANNEL &nbsp; &nbsp;</strong></a><strong> &nbsp;</strong></p><p><a href=\"/disclaimer\"><span class=\"disclaimer\">Disclaimer //</span></a><span class=\"disclaimer\">&nbsp;</span><a href=\"/academics/iqac\"><span class=\"con\">IQAC&nbsp;</span></a><span class=\"con\">// </span><!-- <a href=\"/sites/default/files/2020-12/Human%20rights%20cell.pdf\">--><a href=\"https://www.sathyabama.ac.in/IQAC/SR\"><span class=\"con\">Sustainability Report</span></a><span class=\"con\">&nbsp;// </span><a href=\"https://www.sathyabama.ac.in/sites/default/files/2020-12/Gender%20Policy%20%282%29.pdf\"><span class=\"con\">Gender Policy</span></a><span class=\"con\">//</span><a href=\"/feedback\"><span class=\"feedback\">Feedback //</span></a><span class=\"feedback\"> </span><a href=\"/privacy-policy\"><span class=\"privacy\">Privacy Policy //</span></a><span class=\"privacy\"> </span><a href=\"/terms-of-use\"><span class=\"terms\">Terms of Use //</span></",
+  "mob": [
+    {
+      "t": "Whatsapp",
+      "bg": "rgb(105, 212, 101)",
+      "bgi": "url(\"https://www.sathyabama.ac.in/themes/custom/sathyabama/images/whatsapp_wht.png\")",
+      "color": "rgb(255, 255, 255)",
+      "size": "14px"
+    },
+    {
+      "t": "Admission",
+      "bg": "rgb(128, 21, 53)",
+      "bgi": "url(\"https://www.sathyabama.ac.in/themes/custom/sathyabama/images/sb_email.png\")",
+      "color": "rgb(255, 255, 255)",
+      "size": "14px"
+    },
+    {
+      "t": "Phone",
+      "bg": "rgb(66, 150, 178)",
+      "bgi": "url(\"https://www.sathyabama.ac.in/themes/custom/sathyabama/images/sb_call.png\")",
+      "color": "rgb(255, 255, 255)",
+      "size": "14px"
+    }
+  ],
+  "btt": {
+    "bgi": "url(\"https://www.sathyabama.ac.in/themes/custom/sathyabama/images/sb_top-button.svg\")",
+    "w": "70px",
+    "h": "70px",
+    "bg": "rgba(0, 0, 0, 0)"
+  },
+  "rotWrap": {
+    "cls": "",
+    "html": "<section>\n  \n    \n\n   \n<div class=\"col-md-12 col-lg-3\"> \n<div class=\"row\">\n<div class=\"cs-container\" style=\"overflow: visible; position: relative; max-width: 140px;\"><div id=\"cs-slider\" style=\"float: left; overflow: hidden; width: 100%; max-width: 140px;\" class=\"cs-slider\">\n      <img src=\"/sites/default/files/2023-11/rot-logo_0005_logo.jpg\" width=\"140\" height=\"80\" alt=\"NAAC\" class=\"img-responsive\" style=\"max-width: 100%; display: block;\">\n   \n         <img src=\"/sites/default/files/2023-11/rot-logo_0003_NIRF.jpg\" width=\"140\" height=\"80\" alt=\"NIRF\" class=\"img-responsive\" style=\"display: none; ",
+    "rect": "{\"x\":102.5999984741211,\"y\":-6710.03759765625,\"width\":170,\"height\":100,\"top\":-6710.03759765625,\"right\":272.5999984741211,\"bottom\":-6610.03759765625,\"left\":102.5999984741211}"
+  }
+}

@@ -1,0 +1,1727 @@
+[
+ {
+  "file": "/assets/branding/sathyabama-logo.svg",
+  "url": "https://www.sathyabama.ac.in/themes/custom/sathyabama/logo.svg",
+  "category": "branding",
+  "section": "Header / footer logo",
+  "bytes_original": 137498,
+  "dims": "vector",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/branding/rot-logo_0005_logo.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2023-11/rot-logo_0005_logo.jpg",
+  "category": "branding",
+  "section": "Header ranking & accreditation rotator",
+  "bytes_original": 30112,
+  "dims": "140x80",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/branding/rot-logo_0003_NIRF.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2023-11/rot-logo_0003_NIRF.jpg",
+  "category": "branding",
+  "section": "Header ranking & accreditation rotator",
+  "bytes_original": 24773,
+  "dims": "140x80",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/branding/rot-logo_0004_National_Board_of_Accreditation.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2023-11/rot-logo_0004_National_Board_of_Accreditation.jpg",
+  "category": "branding",
+  "section": "Header ranking & accreditation rotator",
+  "bytes_original": 33455,
+  "dims": "140x80",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/branding/rot-logo_0002_QSAsia--logo-1623329081417.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2023-11/rot-logo_0002_QSAsia%20-logo-1623329081417.jpg",
+  "category": "branding",
+  "section": "Header ranking & accreditation rotator",
+  "bytes_original": 25724,
+  "dims": "140x80",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/branding/rot-logo_0001_QSWUR-logo-1623329081417.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2023-11/rot-logo_0001_QSWUR-logo-1623329081417.jpg",
+  "category": "branding",
+  "section": "Header ranking & accreditation rotator",
+  "bytes_original": 24639,
+  "dims": "140x80",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/branding/rot-logo_0000_Timesnow-Sathyabama-Raking.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2023-11/rot-logo_0000_Timesnow%20Sathyabama%20Raking.jpg",
+  "category": "branding",
+  "section": "Header ranking & accreditation rotator",
+  "bytes_original": 28255,
+  "dims": "140x80",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/branding/rot-logo_0006_ABET.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2023-11/rot-logo_0006_ABET.jpg",
+  "category": "branding",
+  "section": "Header ranking & accreditation rotator",
+  "bytes_original": 20381,
+  "dims": "140x80",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/icons/app-store-badge.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/sb_store-apple.png",
+  "category": "icons",
+  "section": "Connect bar - App Store badge",
+  "bytes_original": 2292,
+  "dims": "98x34",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/icons/google-play-badge.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/sb_store-android.png",
+  "category": "icons",
+  "section": "Connect bar - Google Play badge",
+  "bytes_original": 2901,
+  "dims": "109x33",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/icons/sb_social-1.svg",
+  "url": "https://www.sathyabama.ac.in/themes/custom/sathyabama/images/sb_social-1.svg",
+  "category": "icons",
+  "section": "Theme UI icon",
+  "bytes_original": 10319,
+  "dims": "vector",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/icons/sb_social-2.png",
+  "url": "https://www.sathyabama.ac.in/themes/custom/sathyabama/images/sb_social-2.png",
+  "category": "icons",
+  "section": "Theme UI icon",
+  "bytes_original": 4670,
+  "dims": "274x90",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/icons/flash.png",
+  "url": "https://www.sathyabama.ac.in/themes/custom/sathyabama/images/flash.png",
+  "category": "icons",
+  "section": "Theme UI icon",
+  "bytes_original": 4747,
+  "dims": "512x512",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/icons/home.png",
+  "url": "https://www.sathyabama.ac.in/themes/custom/sathyabama/images/home.png",
+  "category": "icons",
+  "section": "Theme UI icon",
+  "bytes_original": 5202,
+  "dims": "512x512",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/icons/sb_plus.png",
+  "url": "https://www.sathyabama.ac.in/themes/custom/sathyabama/images/sb_plus.png",
+  "category": "icons",
+  "section": "Theme UI icon",
+  "bytes_original": 245,
+  "dims": "24x24",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/icons/sb_minus.png",
+  "url": "https://www.sathyabama.ac.in/themes/custom/sathyabama/images/sb_minus.png",
+  "category": "icons",
+  "section": "Theme UI icon",
+  "bytes_original": 201,
+  "dims": "24x24",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/icons/sb_call.png",
+  "url": "https://www.sathyabama.ac.in/themes/custom/sathyabama/images/sb_call.png",
+  "category": "icons",
+  "section": "Theme UI icon",
+  "bytes_original": 521,
+  "dims": "32x32",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/icons/sb_email.png",
+  "url": "https://www.sathyabama.ac.in/themes/custom/sathyabama/images/sb_email.png",
+  "category": "icons",
+  "section": "Theme UI icon",
+  "bytes_original": 437,
+  "dims": "32x32",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/icons/sb_drop-2.svg",
+  "url": "https://www.sathyabama.ac.in/themes/custom/sathyabama/images/sb_drop-2.svg",
+  "category": "icons",
+  "section": "Theme UI icon",
+  "bytes_original": 638,
+  "dims": "vector",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/icons/sb_top-button.svg",
+  "url": "https://www.sathyabama.ac.in/themes/custom/sathyabama/images/sb_top-button.svg",
+  "category": "icons",
+  "section": "Theme UI icon",
+  "bytes_original": 1289,
+  "dims": "vector",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/icons/whatsapp_wht.png",
+  "url": "https://www.sathyabama.ac.in/themes/custom/sathyabama/images/whatsapp_wht.png",
+  "category": "icons",
+  "section": "Theme UI icon",
+  "bytes_original": 6578,
+  "dims": "417x408",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/icons/whatsapp.png",
+  "url": "https://www.sathyabama.ac.in/themes/custom/sathyabama/images/whatsapp.png",
+  "category": "icons",
+  "section": "Theme UI icon",
+  "bytes_original": 572613,
+  "dims": "2050x2050",
+  "optimised": "1400x1400",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/icons/closeicon.png",
+  "url": "https://www.sathyabama.ac.in/themes/custom/sathyabama/images/closeicon.png",
+  "category": "icons",
+  "section": "Theme UI icon",
+  "bytes_original": 1551,
+  "dims": "64x64",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/icons/sb_button-arrow-2.svg",
+  "url": "https://www.sathyabama.ac.in/themes/custom/sathyabama/images/sb_button-arrow-2.svg",
+  "category": "icons",
+  "section": "Theme UI icon",
+  "bytes_original": 825,
+  "dims": "vector",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/icons/sb_link.svg",
+  "url": "https://www.sathyabama.ac.in/themes/custom/sathyabama/images/sb_link.svg",
+  "category": "icons",
+  "section": "Theme UI icon",
+  "bytes_original": 1421,
+  "dims": "vector",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/icons/programme-cap-icon.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2019-11/Education-certification-yellow.png",
+  "category": "icons",
+  "section": "Programme Offered card icon",
+  "bytes_original": 991,
+  "dims": "197x205",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/banners/Computing_0.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/Computing_0.jpg",
+  "category": "banners",
+  "section": "School introduction",
+  "bytes_original": 2343396,
+  "dims": "6000x1500",
+  "optimised": "2400x600",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/banners/SIST---Computing-Web-Banner--1600x600px-.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/SIST---Computing-Web-Banner-%281600x600px%29.jpg",
+  "category": "banners",
+  "section": "School introduction",
+  "bytes_original": 402510,
+  "dims": "1600x600",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-01.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/1.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 33992,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-02.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/2.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 34111,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-03.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/3.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 19275,
+  "dims": "308x131",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-04.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/4.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 33975,
+  "dims": "308x131",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-05.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/5.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 17762,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-06.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/6.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 22000,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-07.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/7.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 40059,
+  "dims": "320x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-08.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/8.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 12515,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-09.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/9.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 84703,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-10.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/10.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 28069,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-11.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/11.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 355576,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-12.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/12.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 28576,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-13.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/13.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 116198,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-14.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/14.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 93131,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-15.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/15.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 10640,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-16.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/16.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 150971,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-17.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/17.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 34097,
+  "dims": "321x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-18.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/18.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 836111,
+  "dims": "308x130",
+  "optimised": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-19.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/19.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 57577,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-20.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/20.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 174323,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-21.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/21.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 65381,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-22.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/22.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 177158,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-23.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/23.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 62010,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-24.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/24.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 41681,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-25.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/25.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 152775,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-26.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/26.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 19669,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-27.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/27.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 610047,
+  "dims": "308x130",
+  "optimised": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-28.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/28.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 81400,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-29.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/29.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 58294,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-30.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/30.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 26523,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-31.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/31.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 43944,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-32.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/32.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 26067,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-33.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/33.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 26342,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-34.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/34.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 46753,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-35.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/35.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 76543,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-36.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/36.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 36891,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-37.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/37.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 119397,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-38.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/38.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 51654,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-39.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/39.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 13209,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/recruiter-40.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/40.png",
+  "category": "recruiters",
+  "section": "Our Top Recruiters marquee",
+  "bytes_original": 70071,
+  "dims": "308x130",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/2023-Testimonial-Amazon-CSE-2-.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2023-01/2023-Testimonial-Amazon-CSE%282%29.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 126787,
+  "dims": "540x540",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/2023-Testimonial-Presidio-CSE.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2023-01/2023-Testimonial-Presidio-CSE.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 108985,
+  "dims": "540x540",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/2023-Testimonial-Sterlite-IT.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2023-01/2023-Testimonial-Sterlite-IT.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 119984,
+  "dims": "540x540",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38110044-CSE-Deloitte-Sujith-Kumar.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110044-CSE-Deloitte-Sujith%20Kumar.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 627425,
+  "dims": "4395x3100",
+  "optimised": "1400x987",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38110094-CSE-CSG-Sai-Tejaswi.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110094-CSE-CSG-Sai%20Tejaswi.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 255129,
+  "dims": "2366x1657",
+  "optimised": "1400x980",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38110185-CSE-Gurrala-Sairam-reddy-FRESHWORKS.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110185-CSE-Gurrala%20Sairam%20reddy-FRESHWORKS.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 24868,
+  "dims": "473x355",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38110196-CSE-LocalStack-Harsh-Bardhan-Mishra.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110196-CSE-LocalStack-Harsh%20Bardhan%20Mishra.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 356115,
+  "dims": "2366x2442",
+  "optimised": "1400x1445",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38110301-CSE-Walmat-Manjunath.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110301-CSE-Walmat-Manjunath.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 1059915,
+  "dims": "5860x5214",
+  "optimised": "1400x1246",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38110358-CSE-Nokia-Nayana.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110358-CSE-Nokia-Nayana.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 1127853,
+  "dims": "5750x3880",
+  "optimised": "1400x945",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38110366-CSE-Siemens-Tumula-Nikhil.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110366-CSE-Siemens-Tumula%20Nikhil.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 501447,
+  "dims": "3485x2423",
+  "optimised": "1400x973",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38110407-CSE-SliconLabs-Piu.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110407-CSE-SliconLabs-Piu.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 767156,
+  "dims": "2381x3368",
+  "optimised": "1400x1980",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38110464-CSE-Cisco-Rohit-Varma.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110464-CSE-Cisco-Rohit%20Varma.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 233255,
+  "dims": "1620x1620",
+  "optimised": "1400x1400",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38110522-CSE-Verizon-Sadu-Shashank-Reddy.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110522-CSE-Verizon-Sadu%20Shashank%20Reddy.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 51291,
+  "dims": "640x454",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38110549-CSE-Cisco-Sreenidhi.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110549-CSE-Cisco-Sreenidhi.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 253648,
+  "dims": "1620x1620",
+  "optimised": "1400x1400",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38110553-CSE-STL-Srija-Saha.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110553-CSE-STL-Srija%20Saha.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 926661,
+  "dims": "5860x5280",
+  "optimised": "1400x1261",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38110570-CSE-Sumana-Saha-DELOITTE.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110570-CSE-Sumana%20Saha-DELOITTE.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 28746,
+  "dims": "473x355",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38110605-CSE-Ernst-Young-TUMU-RENU-SRI.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110605-CSE-Ernst%26Young-TUMU%20RENU%20SRI.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 26366,
+  "dims": "400x400",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38110640-CSE-WellsFargo-VenkateshwarS.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110640-CSE-WellsFargo-VenkateshwarS.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 278683,
+  "dims": "2366x1657",
+  "optimised": "1400x980",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38120031-WELLS-FARGO-Immaculate-Maria-Fernando.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38120031-WELLS%20FARGO-Immaculate%20Maria%20Fernando.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 383317,
+  "dims": "3548x1867",
+  "optimised": "1400x737",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38120057-Publicis-Sapient-Piyush-Sinha.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38120057-Publicis%20Sapient-Piyush%20Sinha.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 19472,
+  "dims": "400x400",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38120059-HCL-Pradyotan-Raju.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38120059-HCL-Pradyotan%20Raju.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 24971,
+  "dims": "400x400",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/students/SIST-2022-38120081-IT-Bank-of-America-Soundharya-S.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38120081-IT-Bank%20of%20America-Soundharya%20S.jpg",
+  "category": "students",
+  "section": "Student Testimonials marquee",
+  "bytes_original": 293507,
+  "dims": "1620x1620",
+  "optimised": "1400x1400",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/research/funded_0.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/styles/research_tab_image_285_197/public/2020-01/funded_0.jpg?itok=rXCK4FG4",
+  "category": "research",
+  "section": "Research tabs",
+  "bytes_original": 8148,
+  "dims": "285x197",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/research/publication-Logo-final_0.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/styles/research_tab_image_285_197/public/2020-01/publication%20Logo%20final_0.jpg?itok=Vx53kMz2",
+  "category": "research",
+  "section": "Research tabs",
+  "bytes_original": 6600,
+  "dims": "285x197",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/research/patented_4.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/styles/research_tab_image_285_197/public/2020-01/patented_4.jpg?itok=Uq5eSx--",
+  "category": "research",
+  "section": "Research tabs",
+  "bytes_original": 7163,
+  "dims": "285x197",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/facilities/sist-day-103935-2.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/sist%20day%20103935-2.jpg",
+  "category": "facilities",
+  "section": "Sathyabama Centre for Advanced Studies (SCAS)",
+  "bytes_original": 8075501,
+  "dims": "5575x3764",
+  "optimised": "1400x945",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/facilities/SIST-DAY12847.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/SIST%20DAY12847.jpg",
+  "category": "facilities",
+  "section": "Sathyabama Centre for Advanced Studies (SCAS)",
+  "bytes_original": 1524850,
+  "dims": "5824x4368",
+  "optimised": "1400x1050",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/facilities/SIST-DAY12928.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/SIST%20DAY12928.jpg",
+  "category": "facilities",
+  "section": "Sathyabama Centre for Advanced Studies (SCAS)",
+  "bytes_original": 1045069,
+  "dims": "5824x4368",
+  "optimised": "1400x1050",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/facilities/SIST-DAY12798.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/SIST%20DAY12798.jpg",
+  "category": "facilities",
+  "section": "Sathyabama Centre for Advanced Studies (SCAS)",
+  "bytes_original": 1373223,
+  "dims": "5824x4368",
+  "optimised": "1400x1050",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/MoU_final_1.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/MoU_final_1.png",
+  "category": "collaborations",
+  "section": "Insights - Collaboration and MoUs",
+  "bytes_original": 218964,
+  "dims": "687x585",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/4.MoU_photo_square_white.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/4.MoU_photo_square_white.jpg",
+  "category": "collaborations",
+  "section": "Insights - Collaboration and MoUs",
+  "bytes_original": 208109,
+  "dims": "1008x663",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/facilities/smartclassroom07.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/smartclassroom07.jpg",
+  "category": "facilities",
+  "section": "Insights - Facilities",
+  "bytes_original": 2932760,
+  "dims": "2400x1800",
+  "optimised": "1400x1050",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/facilities/Internet.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/Internet.png",
+  "category": "facilities",
+  "section": "Insights - Facilities",
+  "bytes_original": 209026,
+  "dims": "701x539",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/laboratories/ResearchLab2.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/ResearchLab2.jpg",
+  "category": "laboratories",
+  "section": "Laboratories",
+  "bytes_original": 270611,
+  "dims": "1440x960",
+  "optimised": "1400x933",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/laboratories/PROGRAMMING-LAB.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/PROGRAMMING%20LAB.jpg",
+  "category": "laboratories",
+  "section": "Laboratories",
+  "bytes_original": 165479,
+  "dims": "664x443",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/laboratories/Virtual-Computing-Lab.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/Virtual%20Computing%20Lab.jpg",
+  "category": "laboratories",
+  "section": "Laboratories",
+  "bytes_original": 176833,
+  "dims": "679x453",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/laboratories/Data-Science-Lab.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/Data%20Science%20Lab.jpg",
+  "category": "laboratories",
+  "section": "Laboratories",
+  "bytes_original": 187696,
+  "dims": "720x480",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/laboratories/Cloud-Computing-Lab.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/Cloud%20Computing%20Lab.jpg",
+  "category": "laboratories",
+  "section": "Laboratories",
+  "bytes_original": 202482,
+  "dims": "691x417",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/laboratories/02.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/02.png",
+  "category": "laboratories",
+  "section": "Laboratories",
+  "bytes_original": 5684235,
+  "dims": "2472x1536",
+  "optimised": "1400x870",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/laboratories/01.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/01.png",
+  "category": "laboratories",
+  "section": "Laboratories",
+  "bytes_original": 5349814,
+  "dims": "2154x1482",
+  "optimised": "1400x963",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/3.CSE-Mobility---CSE-Specialization.jpeg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/3.CSE%20Mobility%20-%20CSE%20Specialization.jpeg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 227425,
+  "dims": "1003x667",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/2.CSE_IV.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/2.CSE_IV.jpg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 256239,
+  "dims": "1232x591",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/1.Technosummit.JPG",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/1.Technosummit.JPG",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 281105,
+  "dims": "1066x599",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/prime-minister-narendra-modi-with-Sathyabama-University-students-1-_0.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/prime-minister-narendra-modi-with-Sathyabama-University-students%20%281%29_0.jpg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 130524,
+  "dims": "750x429",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/MoU-1-_0.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/MoU%20%281%29_0.jpg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 212374,
+  "dims": "1009x691",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/CSE_Industrial_Visit-NIE-1-.jpeg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/CSE_Industrial_Visit-NIE%20%281%29.jpeg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 190087,
+  "dims": "998x665",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/International-Collaboration.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/International-Collaboration.jpg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 232851,
+  "dims": "1009x601",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/International_conference.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/International_conference.jpg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 192467,
+  "dims": "988x622",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/StPauls_Annexure-1_Inauguration-1-.JPG",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/StPauls_Annexure-1_Inauguration%20%281%29.JPG",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 193171,
+  "dims": "1012x577",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/Gomathi_Malaysia_1.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/Gomathi_Malaysia_1.jpg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 241193,
+  "dims": "1017x763",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/SWE_Award.jpeg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/SWE_Award.jpeg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 86776,
+  "dims": "602x401",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/inspire-26_0.jpeg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/inspire-26_0.jpeg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 186988,
+  "dims": "931x611",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/International_seminar_1.jpeg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/International_seminar_1.jpeg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 154958,
+  "dims": "1024x528",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/Leetcode_0.jpeg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/Leetcode_0.jpeg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 199707,
+  "dims": "1280x576",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/Explainable_AI_0.jpeg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/Explainable_AI_0.jpeg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 234650,
+  "dims": "896x672",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/1_0.jpeg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/1_0.jpeg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 237455,
+  "dims": "1000x750",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/event-2.jpeg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/event-2.jpeg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 226872,
+  "dims": "1064x622",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/event-3.jpeg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/event-3.jpeg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 153670,
+  "dims": "1002x605",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/3_5.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/3_5.png",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 572505,
+  "dims": "1000x750",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/7_2.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/7_2.jpg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 306828,
+  "dims": "1000x750",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/8_2.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/8_2.jpg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 332479,
+  "dims": "1000x750",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/inspire-26.jpeg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/inspire-26.jpeg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 186988,
+  "dims": "931x611",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/International_seminar.jpeg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/International_seminar.jpeg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 122176,
+  "dims": "1280x660",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/outreach_0.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/outreach_0.jpg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 523941,
+  "dims": "1411x793",
+  "optimised": "1400x787",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/Leetcode.jpeg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/Leetcode.jpeg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 124038,
+  "dims": "1600x719",
+  "optimised": "1400x629",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/Explainable_AI.jpeg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/Explainable_AI.jpeg",
+  "category": "events",
+  "section": "Events",
+  "bytes_original": 250151,
+  "dims": "1280x960",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/FL1.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/FL1.png",
+  "category": "events",
+  "section": "Frontier Lecture Series",
+  "bytes_original": 1118874,
+  "dims": "864x576",
+  "optimised": "864x576",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/IMG_0320a.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/IMG_0320a.jpg",
+  "category": "events",
+  "section": "Frontier Lecture Series",
+  "bytes_original": 172479,
+  "dims": "864x576",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/DSC_0027a.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/DSC_0027a.jpg",
+  "category": "events",
+  "section": "Frontier Lecture Series",
+  "bytes_original": 220958,
+  "dims": "804x534",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/guestalk27jan2020IMG6406aaa.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/guestalk27jan2020IMG6406aaa.jpg",
+  "category": "events",
+  "section": "Frontier Lecture Series",
+  "bytes_original": 154569,
+  "dims": "864x576",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/workshop31_aug_2019IMG_0337aaa.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/workshop31_aug_2019IMG_0337aaa.jpg",
+  "category": "events",
+  "section": "Frontier Lecture Series",
+  "bytes_original": 163550,
+  "dims": "864x576",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/guesttalk_aug30_2019IMG_0313aaa.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/guesttalk_aug30_2019IMG_0313aaa.jpg",
+  "category": "events",
+  "section": "Frontier Lecture Series",
+  "bytes_original": 234591,
+  "dims": "864x576",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/events/Jayakumar-kapali.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/Jayakumar%20kapali.jpg",
+  "category": "events",
+  "section": "Frontier Lecture Series",
+  "bytes_original": 186169,
+  "dims": "952x609",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/4.jpeg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/4.jpeg",
+  "category": "collaborations",
+  "section": "Professional Activities",
+  "bytes_original": 301602,
+  "dims": "1065x600",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/6_1.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/6_1.png",
+  "category": "collaborations",
+  "section": "Professional Activities",
+  "bytes_original": 1059237,
+  "dims": "1066x600",
+  "optimised": "1066x600",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/csi-chapter3_1.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/csi%20chapter3_1.jpg",
+  "category": "collaborations",
+  "section": "Professional Activities",
+  "bytes_original": 82533,
+  "dims": "627x465",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/csi_0.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/csi_0.png",
+  "category": "collaborations",
+  "section": "Professional Activities",
+  "bytes_original": 4845,
+  "dims": "125x125",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/1200px-IEEE_logoa.svg_.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/1200px-IEEE_logoa.svg_.png",
+  "category": "collaborations",
+  "section": "Professional Activities",
+  "bytes_original": 8606,
+  "dims": "300x98",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/iste-logo.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/iste%20logo.jpg",
+  "category": "collaborations",
+  "section": "Professional Activities",
+  "bytes_original": 13355,
+  "dims": "225x225",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/IEE-TEJA2_0.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/IEE%20TEJA2_0.jpg",
+  "category": "collaborations",
+  "section": "Professional Activities",
+  "bytes_original": 71809,
+  "dims": "723x505",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/academics/cisco_0.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/cisco_0.jpg",
+  "category": "academics",
+  "section": "Certification Courses",
+  "bytes_original": 164063,
+  "dims": "1008x672",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/academics/RedHata.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/RedHata.jpg",
+  "category": "academics",
+  "section": "Certification Courses",
+  "bytes_original": 92638,
+  "dims": "633x474",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/academics/raspberrya.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/raspberrya.png",
+  "category": "academics",
+  "section": "Certification Courses",
+  "bytes_original": 570825,
+  "dims": "672x429",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/academics/avsvmware2.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/avsvmware2.jpg",
+  "category": "academics",
+  "section": "Certification Courses",
+  "bytes_original": 141600,
+  "dims": "800x507",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/academics/redhat-exam.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/redhat%20exam.png",
+  "category": "academics",
+  "section": "Certification Courses",
+  "bytes_original": 506217,
+  "dims": "803x340",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/103sel.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/103sel.jpg",
+  "category": "collaborations",
+  "section": "Semester Abroad Programmes",
+  "bytes_original": 277137,
+  "dims": "800x600",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/university-of-Texas-dallas-viswas-puli-full.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/university%20of%20Texas%20dallas%20viswas%20puli%20full.jpg",
+  "category": "collaborations",
+  "section": "Semester Abroad Programmes",
+  "bytes_original": 57617,
+  "dims": "960x453",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/asiapacific_sel.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/asiapacific_sel.jpg",
+  "category": "collaborations",
+  "section": "Semester Abroad Programmes",
+  "bytes_original": 139026,
+  "dims": "672x448",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/nus_Sel.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/nus_Sel.jpg",
+  "category": "collaborations",
+  "section": "Semester Abroad Programmes",
+  "bytes_original": 100052,
+  "dims": "481x640",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/IMG-20200804-WA0036.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/IMG-20200804-WA0036.jpg",
+  "category": "collaborations",
+  "section": "Semester Abroad Programmes",
+  "bytes_original": 258185,
+  "dims": "1280x720",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/summer-school-certification-ahamed-dahlan-cloud-computingaaa.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/summer%20school%20certification%20ahamed%20dahlan%20cloud%20computingaaa.jpg",
+  "category": "collaborations",
+  "section": "Semester Abroad Programmes",
+  "bytes_original": 234816,
+  "dims": "800x533",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/UoM.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/UoM.jpg",
+  "category": "collaborations",
+  "section": "Semester Abroad Programmes",
+  "bytes_original": 86623,
+  "dims": "597x449",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/gcmt.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/gcmt.jpg",
+  "category": "collaborations",
+  "section": "Semester Abroad Programmes",
+  "bytes_original": 70780,
+  "dims": "501x370",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/bANGLADESH_0.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/bANGLADESH_0.jpg",
+  "category": "collaborations",
+  "section": "Semester Abroad Programmes",
+  "bytes_original": 50993,
+  "dims": "427x322",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/LING.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/LING.jpg",
+  "category": "collaborations",
+  "section": "Semester Abroad Programmes",
+  "bytes_original": 492558,
+  "dims": "1498x1342",
+  "optimised": "1400x1254",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/Jakir-HOssena.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/Jakir%20HOssena.jpg",
+  "category": "collaborations",
+  "section": "Semester Abroad Programmes",
+  "bytes_original": 84539,
+  "dims": "630x398",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/selected_1.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/selected_1.jpg",
+  "category": "collaborations",
+  "section": "Semester Abroad Programmes",
+  "bytes_original": 102052,
+  "dims": "640x408",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/Prof-Wilson.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/Prof%20Wilson.jpg",
+  "category": "collaborations",
+  "section": "Semester Abroad Programmes",
+  "bytes_original": 175779,
+  "dims": "798x460",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/selectedutdallas.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/selectedutdallas.jpg",
+  "category": "collaborations",
+  "section": "Semester Abroad Programmes",
+  "bytes_original": 118764,
+  "dims": "672x504",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/collaborations/59sel.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/59sel.jpg",
+  "category": "collaborations",
+  "section": "Semester Abroad Programmes",
+  "bytes_original": 181141,
+  "dims": "864x576",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/our-top-recruiters_2.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/our%20top%20recruiters_2.jpg",
+  "category": "recruiters",
+  "section": "Placement",
+  "bytes_original": 398162,
+  "dims": "1205x1370",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/CTC-2.png",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/CTC-2.png",
+  "category": "recruiters",
+  "section": "Placement",
+  "bytes_original": 263041,
+  "dims": "322x390",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/CTC_0.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/CTC_0.jpg",
+  "category": "recruiters",
+  "section": "Placement",
+  "bytes_original": 104577,
+  "dims": "452x640",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/2016_2020_b_sel_0.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/2016_2020_b_sel_0.jpg",
+  "category": "recruiters",
+  "section": "Placement",
+  "bytes_original": 197054,
+  "dims": "960x720",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/Amazon_0.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/Amazon_0.jpg",
+  "category": "recruiters",
+  "section": "Placement",
+  "bytes_original": 480742,
+  "dims": "1296x823",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/Capgemini.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/Capgemini.jpg",
+  "category": "recruiters",
+  "section": "Placement",
+  "bytes_original": 604809,
+  "dims": "1440x919",
+  "optimised": "1400x893",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/HCL-Select-1.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/HCL-Select-1.jpg",
+  "category": "recruiters",
+  "section": "Placement",
+  "bytes_original": 472739,
+  "dims": "1296x825",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/HumanResocia.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/HumanResocia.jpg",
+  "category": "recruiters",
+  "section": "Placement",
+  "bytes_original": 573924,
+  "dims": "1440x916",
+  "optimised": "1400x891",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/Seimens.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/Seimens.jpg",
+  "category": "recruiters",
+  "section": "Placement",
+  "bytes_original": 601204,
+  "dims": "1440x913",
+  "optimised": "1400x888",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/TCS-PLACEMENT_sel.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/TCS%20PLACEMENT_sel.jpg",
+  "category": "recruiters",
+  "section": "Placement",
+  "bytes_original": 327688,
+  "dims": "1037x661",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/WIPRO-PLACEMENT_SEL.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/WIPRO%20PLACEMENT_SEL.jpg",
+  "category": "recruiters",
+  "section": "Placement",
+  "bytes_original": 265447,
+  "dims": "864x547",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/CTS-PLACEMENT-2018sel.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/CTS%20PLACEMENT%202018sel.jpg",
+  "category": "recruiters",
+  "section": "Placement",
+  "bytes_original": 351608,
+  "dims": "1107x703",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/CTS-PLACEMENT-sel.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/CTS%20PLACEMENT-sel.jpg",
+  "category": "recruiters",
+  "section": "Placement",
+  "bytes_original": 242039,
+  "dims": "830x526",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/placement.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/placement.jpg",
+  "category": "recruiters",
+  "section": "Placement",
+  "bytes_original": 114794,
+  "dims": "1024x683",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/recruiters/entrepreneurs2.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/inline-images/entrepreneurs2.jpg",
+  "category": "recruiters",
+  "section": "Placement",
+  "bytes_original": 167688,
+  "dims": "679x767",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/alumni/bikram.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/styles/alumini_image_189_200_/public/2019-12/bikram.jpg?itok=8bz5rYAd",
+  "category": "alumni",
+  "section": "Distinguished Alumni",
+  "bytes_original": 7146,
+  "dims": "189x200",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/alumni/Balraj.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/styles/alumini_image_189_200_/public/2019-12/Balraj.jpg?itok=GTdrynTD",
+  "category": "alumni",
+  "section": "Distinguished Alumni",
+  "bytes_original": 5991,
+  "dims": "189x200",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/alumni/prsana.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/styles/alumini_image_189_200_/public/2019-12/prsana.jpg?itok=HhYmoaIf",
+  "category": "alumni",
+  "section": "Distinguished Alumni",
+  "bytes_original": 5625,
+  "dims": "189x200",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/alumni/Shakthivel.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/styles/alumini_image_189_200_/public/2019-12/Shakthivel.jpg?itok=9TxijurS",
+  "category": "alumni",
+  "section": "Distinguished Alumni",
+  "bytes_original": 6563,
+  "dims": "189x200",
+  "status": "downloaded"
+ },
+ {
+  "file": "/assets/alumni/sangeetha2.jpg",
+  "url": "https://www.sathyabama.ac.in/sites/default/files/styles/alumini_image_189_200_/public/2019-12/sangeetha2.jpg?itok=YGrRTItA",
+  "category": "alumni",
+  "section": "Distinguished Alumni",
+  "bytes_original": 8278,
+  "dims": "189x200",
+  "status": "downloaded"
+ }
+]

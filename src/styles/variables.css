@@ -1,0 +1,67 @@
+/*
+ * Design tokens extracted from the official page
+ * https://www.sathyabama.ac.in/academics/schools/school-computing (computed styles, Dec 2026).
+ * See DESIGN-REFERENCE.md for where each value was measured.
+ */
+:root {
+  /* Institutional maroon palette */
+  --sb-maroon-top: #9e1c3f;       /* top utility bar, news title, bullets, sticky tab */
+  --sb-maroon-nav: #831238;       /* main navigation bar */
+  --sb-maroon: #801639;           /* programme block, dean bar, accordion titles, box borders */
+  --sb-maroon-dark: #6a1031;      /* programme cards */
+  --sb-maroon-tab: #7b1640;       /* active department tab */
+  --sb-maroon-crumb: #821637;     /* active breadcrumb */
+  --sb-maroon-mob: #801535;       /* mobile "Admission" button */
+  --sb-rose-border: #9f4d69;      /* research cards, alumni cards */
+  --sb-nav-separator: #e4c4cf;
+  --sb-accordion-bg: #ecdde2;
+  --sb-panel-bg: #fbf9fa;
+  --sb-panel-inner: #f8f6f7;
+  --sb-ticker-bg: #fff7f7;
+  --sb-line: #f5edf0;
+  --sb-gradient: linear-gradient(135deg, #ec4d84 0, #580221 100%);
+
+  /* Accents */
+  --sb-orange: #ff7a00;           /* LOG IN button, Submit */
+  --sb-orange-dash: #ee7d18;      /* counter box dashed border, accordion +/- icons */
+  --sb-red-heading: #c0392b;      /* "OUR TOP RECRUITERS", "STUDENT TESTIMONIALS", convocation link */
+  --sb-gold-icon: #f5a700;
+
+  /* Text */
+  --sb-text: #333333;
+  --sb-text-dark: #1f1f1f;
+  --sb-text-body: #142635;
+  --sb-heading: #3b4a51;
+  --sb-heading-2: #3c4b52;
+  --sb-crumb: #7e7e7e;
+  --sb-link: #337ab7;
+
+  /* Footer */
+  --sb-footer-bg: #263545;
+  --sb-footer-bottom: #1f313f;
+  --sb-footer-muted: #8c949c;
+  --sb-footer-line: rgba(255, 255, 255, 0.12);
+
+  /* Mobile sticky bar */
+  --sb-mob-whatsapp: #69d465;
+  --sb-mob-phone: #4296b2;
+
+  /* Review tags */
+  --tag-official: #2f6f4f;
+  --tag-parent: #8a5a00;
+  --tag-confirmed: #1d4f91;
+  --tag-placeholder: #b42318;
+
+  /* Typography (official site: Roboto + Roboto Condensed) */
+  --font-base: 'Roboto', Arial, Helvetica, sans-serif;
+  --font-condensed: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+  --font-serif: 'Times New Roman', Times, serif; /* official intro paragraphs render in the browser default serif */
+
+  /* Layout (Bootstrap 3 containers used by the official theme) */
+  --container: 1170px;
+  --gutter: 15px;
+  --header-height: 153px;
+  --topbar-height: 41px;
+  --radius-box: 10px;
+  --transition: all 0.3s ease;
+}

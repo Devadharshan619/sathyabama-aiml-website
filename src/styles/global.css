@@ -1,0 +1,381 @@
+/* Base styles — mirrors the official theme (Bootstrap 3 + Drupal "sathyabama" theme). */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: clip;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--font-base);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--sb-text);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+  border: 0;
+}
+
+a {
+  color: var(--sb-link);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+a:hover,
+a:focus {
+  color: #23527c;
+  text-decoration: underline;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-base);
+  margin: 0;
+}
+
+p {
+  margin: 0 0 11px;
+}
+
+ul,
+ol {
+  margin-top: 0;
+}
+
+figure {
+  margin: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--sb-orange);
+  outline-offset: 2px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* Layout */
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--gutter);
+  padding-right: var(--gutter);
+}
+
+/* Utilities */
+.sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: 8px;
+  top: -60px;
+  z-index: 2000;
+  padding: 10px 16px;
+  background: #fff;
+  color: var(--sb-maroon);
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  top: 8px;
+}
+
+.text-align-justify {
+  text-align: justify;
+}
+
+.text-align-center {
+  text-align: center;
+}
+
+.serif {
+  font-family: var(--font-serif);
+  font-size: 15px;
+}
+
+/* Review-mode source tags */
+.source-tag {
+  display: inline-block;
+  margin: 0 6px 6px 0;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-family: var(--font-base);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  vertical-align: middle;
+  white-space: nowrap;
+  color: #fff;
+}
+
+.source-tag--official {
+  background: var(--tag-official);
+}
+
+.source-tag--parent {
+  background: var(--tag-parent);
+}
+
+.source-tag--confirmed {
+  background: var(--tag-confirmed);
+}
+
+.source-tag--placeholder {
+  background: var(--tag-placeholder);
+}
+
+.source-tag--overlay {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  margin: 0;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* Placeholders */
+.ph-marker {
+  background: #fff1d6;
+  color: #8a3b00;
+  padding: 0 3px;
+  border-radius: 2px;
+  font-weight: 700;
+}
+
+.placeholder-box {
+  margin: 0 0 20px;
+  padding: 14px 18px;
+  border: 2px dashed #d97706;
+  border-radius: 8px;
+  background: #fffaf0;
+}
+
+.placeholder-box p {
+  margin: 0;
+}
+
+.placeholder-box__title {
+  font-weight: 700;
+  color: #8a3b00;
+  margin-bottom: 4px !important;
+}
+
+.placeholder-box__text {
+  color: #5c3b12;
+  font-weight: 400;
+  line-height: 22px;
+}
+
+.image-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  margin: 25px auto;
+  padding: 16px;
+  border: 2px dashed #b9a2aa;
+  background: repeating-linear-gradient(45deg, #f6eef1, #f6eef1 12px, #fbf7f8 12px, #fbf7f8 24px);
+  color: var(--sb-maroon);
+  text-align: center;
+}
+
+.image-placeholder span {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.image-placeholder small {
+  color: #6b5a60;
+  font-weight: 400;
+}
+
+/* Lists with the official small maroon square bullet */
+.sb-list {
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+}
+
+.sb-list li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 10px;
+  font-weight: 400;
+  color: var(--sb-text-dark);
+}
+
+.sb-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 5px;
+  width: 6px;
+  height: 6px;
+  background: var(--sb-maroon-top);
+}
+
+.sb-list--columns {
+  columns: 3 200px;
+  column-gap: 30px;
+}
+
+.sb-list--muted li {
+  color: #6b6b6b;
+}
+
+.sb-list--def li {
+  margin-bottom: 0;
+}
+
+.sb-list--links a {
+  color: var(--sb-maroon);
+  font-weight: 500;
+}
+
+.sb-olist {
+  margin: 0 0 20px;
+  padding-left: 22px;
+  font-weight: 400;
+}
+
+/* Tables (official: Bootstrap .table) */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-bottom: 20px;
+}
+
+.sb-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  font-weight: 400;
+}
+
+.sb-table th,
+.sb-table td {
+  padding: 8px;
+  border: 1px solid #ddd;
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.43;
+}
+
+.sb-table th {
+  background: #f2e8eb;
+  color: var(--sb-maroon);
+  font-weight: 700;
+}
+
+.sb-table--logos td:first-child {
+  width: 160px;
+  text-align: center;
+}
+
+/* Figures inside content */
+.block-figure {
+  margin: 25px auto;
+  text-align: center;
+}
+
+.block-figure img {
+  display: inline-block;
+}
+
+.block-figure figcaption {
+  margin-top: 8px;
+  font-weight: 400;
+  color: var(--sb-text-body);
+}
+
+.block-strong {
+  font-weight: 700 !important;
+  color: var(--sb-text-body);
+}
+
+.block-h3 {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.1;
+  margin: 20px 0 10px;
+  color: var(--sb-text);
+}
+
+.block-h2 {
+  font-size: 37px;
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--sb-heading-2);
+  margin: 40px 0 10px;
+}
+
+.block-h2--italic {
+  font-size: 26px;
+  font-style: italic;
+  font-weight: 700;
+  color: var(--sb-maroon);
+}
+
+.block-note {
+  font-weight: 400;
+  font-style: italic;
+  color: #6b5a60;
+  border-left: 3px solid var(--sb-rose-border);
+  padding-left: 10px;
+}
+
+.aiml-note {
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 400;
+  color: #6b5a60;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

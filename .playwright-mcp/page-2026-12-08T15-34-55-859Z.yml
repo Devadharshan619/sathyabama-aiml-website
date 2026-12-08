@@ -1,0 +1,1549 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e3]:
+    - heading [ref=e4]:
+      - generic [ref=e6]:
+        - generic [ref=e9]:
+          - link "fb" [ref=e10] [cursor=pointer]:
+            - /url: https://www.facebook.com/SathyabamaOfficial/
+          - link "twit" [ref=e11] [cursor=pointer]:
+            - /url: https://twitter.com/sathyabamaSIST
+          - link "insta" [ref=e12] [cursor=pointer]:
+            - /url: https://www.instagram.com/sathyabama.official
+          - link "youtube" [ref=e13] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UCkBMqT83pxjwPhh8mUpZ0hQ
+        - navigation "Top header menu" [ref=e14]:
+          - heading "Top header menu" [level=2] [ref=e15]
+          - list [ref=e16]:
+            - listitem [ref=e17]:
+              - link "Sathyabama-(IDP) 2026-2030" [ref=e18] [cursor=pointer]:
+                - /url: https://heyzine.com/flip-book/6dc3b847e5.html
+            - listitem [ref=e19]:
+              - link "SAEEE 2027-Entrance Exam for ENGG. & ARCH- Apply Now" [ref=e20] [cursor=pointer]:
+                - /url: https://saeee2027.sathyabama.ac.in/
+            - listitem [ref=e21]:
+              - link "Campus Life" [ref=e22] [cursor=pointer]:
+                - /url: /campus-life
+            - listitem [ref=e24]:
+              - link "Alumni" [ref=e25] [cursor=pointer]:
+                - /url: https://alumni.sathyabama.ac.in
+            - listitem [ref=e26]:
+              - link "Careers" [ref=e27] [cursor=pointer]:
+                - /url: /Careers
+            - listitem [ref=e28]:
+              - link "Campuses" [ref=e29] [cursor=pointer]:
+                - /url: https://www.sathyabama.ac.in/campuses/
+        - paragraph [ref=e33] [cursor=pointer]:
+          - img "Search icon" [ref=e34]
+        - search: 
+        - navigation "User account menu" [ref=e35]:
+          - heading "User account menu" [level=2] [ref=e36]
+          - list [ref=e37]:
+            - listitem [ref=e38]:
+              - link "Log in" [ref=e39] [cursor=pointer]:
+                - /url: https://mail.google.com/a/sathyabama.ac.in
+        - img "NIRF" [ref=e44]
+    - banner [ref=e45]:
+      - generic [ref=e46]:
+        - link [ref=e49] [cursor=pointer]:
+          - /url: /
+          - img "Home" [ref=e50]
+        - navigation "Main navigation" [ref=e53]:
+          - heading "Main navigation" [level=2] [ref=e54]
+          - menu [ref=e58]:
+            - listitem [ref=e59]:
+              - link "About Us" [ref=e60] [cursor=pointer]:
+                - /url: /about-us
+              - text: 
+            - listitem [ref=e62]:
+              - link "Academics" [ref=e63] [cursor=pointer]:
+                - /url: /academics
+              - text:    
+            - listitem [ref=e65]:
+              - link "Admissions" [ref=e66] [cursor=pointer]:
+                - /url: /admissions
+            - listitem [ref=e68]:
+              - link "Research" [ref=e69] [cursor=pointer]:
+                - /url: /research
+              - text:    
+            - listitem [ref=e71]:
+              - link "Placements" [ref=e72] [cursor=pointer]:
+                - /url: /placements/overview
+            - listitem [ref=e74]:
+              - link "Online Fee" [ref=e75] [cursor=pointer]:
+                - /url: ""
+            - listitem [ref=e77]:
+              - link "IQAC" [ref=e78] [cursor=pointer]:
+                - /url: /academics/iqac
+  - heading [ref=e80]:
+    - generic [ref=e81]:
+      - generic [ref=e84]:
+        - heading "News Update" [level=2] [ref=e87]
+        - generic [ref=e89]:
+          - generic [ref=e90]:
+            - link "Sathyabama Convocation 2026 | Convocation Report - Allied Health and Healthcare Sciences (2025-2026)" [ref=e92] [cursor=pointer]:
+              - /url: /news/sathyabama-convocation-2026-convocation-report-allied-health-and-healthcare-sciences-2025-2026
+            - text: "|"
+          - generic [ref=e93]:
+            - link "SAEEE -2027 - ENTRANCE EXAM FOR ENGINEERING & ARCHITECTURE- APPLY NOW" [ref=e95] [cursor=pointer]:
+              - /url: /news/saeee-2027-entrance-exam-engineering-architecture-apply-now
+            - text: "|"
+          - generic [ref=e96]:
+            - link "Sathyabama Celebrating 39 years of Vision, Values & Excellence" [ref=e98] [cursor=pointer]:
+              - /url: /news/sathyabama-celebrating-39-years-vision-values-excellence
+            - text: "|"
+          - generic [ref=e99]:
+            - link "TECHNO SUMMIT 26" [ref=e101] [cursor=pointer]:
+              - /url: /news/techno-summit-26
+            - text: "|"
+          - generic [ref=e102]:
+            - link "India Today - India's Best Universities Rankings 2026" [ref=e104] [cursor=pointer]:
+              - /url: /news/india-today-indias-best-universities-rankings-2026
+            - text: "|"
+          - generic [ref=e105]:
+            - link "Entering our 26th Year as DEEMED TO BE UNIVERSITY - July 16,2026" [ref=e107] [cursor=pointer]:
+              - /url: /news/entering-our-26th-year-deemed-be-university-july-162026
+            - text: "|"
+          - generic [ref=e108]:
+            - link "End Semester Examination Results (Apr/May 2026)" [ref=e110] [cursor=pointer]:
+              - /url: /news/end-semester-examination-results-aprmay-2026
+            - text: "|"
+          - generic [ref=e111]:
+            - link "Sathyabama Alumna Secures All India 9th Rank in Indian Forest Service -IFS Examination" [ref=e113] [cursor=pointer]:
+              - /url: /news/sathyabama-alumna-secures-all-india-9th-rank-indian-forest-service-ifs-examination
+            - text: "|"
+          - generic [ref=e114]:
+            - link "The World University Rakings 2026" [ref=e116] [cursor=pointer]:
+              - /url: /news/world-university-rakings-2026
+            - text: "|"
+          - generic [ref=e117]:
+            - link "NIRF - Ranked 53 among India's Top 100 Universities" [ref=e119] [cursor=pointer]:
+              - /url: /news/nirf-ranked-53-among-indias-top-100-universities
+            - text: "|"
+      - list [ref=e120]:
+        - listitem [ref=e121]:
+          - link "Home" [ref=e122] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e123]:
+          - text: ">"
+          - link "academics" [ref=e124] [cursor=pointer]:
+            - /url: https://www.sathyabama.ac.in/academics
+        - listitem [ref=e125]:
+          - text: ">"
+          - link "schools" [ref=e126] [cursor=pointer]:
+            - /url: https://www.sathyabama.ac.in/academics/schools
+        - listitem [ref=e127]: "> School of Computing"
+  - main [ref=e128]:
+    - article [ref=e132]:
+      - generic [ref=e133]:
+        - generic [ref=e136]:
+          - heading "School of Computing" [level=2] [ref=e137]
+          - generic [ref=e138]:
+            - paragraph [ref=e139]:
+              - img "Computing" [ref=e141]
+            - paragraph [ref=e142]
+            - paragraph [ref=e144]: The School of Computing, Sathyabama Institute of Science and Technology welcomes you all. The School of Computing comprises of Department of Computer Science and Engineering and Department of Information Technology. The Department of Computer Science and Engineering provides B.E. Computer Science and Engineering with NBA accreditation, B.E. Computer Science and Engineering with specialization in Artificial Intelligence, B.E. Computer Science and Engineering with specialization in Data Sciences, B.E. Computer Science and Engineering with specialization in IoT, B.E - Computer Science and Engineering with specialization in Artificial Intelligence and Robotics,B.E - Computer Science and Engineering with specialization in Artificial Intelligence and Machine Learning,B.E - Computer Science and Engineering with specialization in Block Chain Technology,B.E - Computer Science and Engineering with specialization in Cyber Security, M.E. Computer Science and Engineering programmes. The Department of Information Technology provides B.Tech Information Technology. The school also offers Ph.D. in Computer Science and Engineering, B.Sc. Computer Science, M.Sc. Computer Science and many certification courses.
+            - paragraph [ref=e145]: The School has MoU with top-notch industries like IBM, Virtusa, Oracle, VMWare, RedHat, Cisco and InfoSys to share knowledge and experience to our students. The school also has Centre of Excellence with CapGemini in order to bridge the gap between industry and academia. Our placements are consistently above 92% for the past three years. Our students are placed with highest salary of 41 lakhs per annum and an average salary of 4 lakhs per annum. Students are guided for placements right from the first year. The students and faculty of the school of computing to their credit have 30 patents, 4 copyrights, 10 in-house projects developed for the Institution and have completed sponsored projects worth 2 crores so far. We cater to various needs of our students. Students are encouraged to be part of various Student Development Clubs to horn skills of their passion.
+            - paragraph [ref=e146]: Our students have built onboard-computing device for the Sathyabama SAT, our flagship in Indian History. Our students were selected as ambassadors for Google, NASA, IBM and have represented our Institution in various stages. The student-abroad programmes have enabled our students to acquire internships, semester-abroad studies in various international universities across the globe.
+            - paragraph [ref=e147]:
+              - link "Convocation Group Photos" [ref=e148] [cursor=pointer]:
+                - /url: https://www.sathyabama.ac.in/node/1539
+            - paragraph [ref=e150]
+            - heading "Our Top Recruiters" [level=2] [ref=e151]
+            - paragraph [ref=e194]
+            - paragraph [ref=e195]:
+              - generic [ref=e196]: STUDENT TESTIMONIALS
+            - paragraph [ref=e197]
+            - paragraph [ref=e198]:
+              - generic [ref=e199]:
+                - link ";" [ref=e200] [cursor=pointer]:
+                  - /url: /sites/default/files/2023-01/2023-Testimonial-Amazon-CSE%281%29.jpg
+                - link ";" [ref=e201] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2023-01/2023-Testimonial-Amazon-CSE%282%29.jpg
+                - link ";" [ref=e203] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2023-01/2023-Testimonial-Presidio-CSE.jpg
+                - link ";" [ref=e205] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2023-01/2023-Testimonial-Sterlite-IT.jpg
+                - link ";" [ref=e207] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110044-CSE-Deloitte-Sujith%20Kumar.jpg
+                - link [ref=e209] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110094-CSE-CSG-Sai%20Tejaswi.jpg
+                - link [ref=e211] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110185-CSE-Gurrala%20Sairam%20reddy-FRESHWORKS.jpg
+                - link [ref=e213] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110196-CSE-LocalStack-Harsh%20Bardhan%20Mishra.jpg
+                - link [ref=e215] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110301-CSE-Walmat-Manjunath.jpg
+                - link [ref=e217] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110358-CSE-Nokia-Nayana.jpg
+                - link [ref=e219] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110366-CSE-Siemens-Tumula%20Nikhil.jpg
+                - link [ref=e221] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110407-CSE-SliconLabs-Piu.jpg
+                - link [ref=e223] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110464-CSE-Cisco-Rohit%20Varma.jpg
+                - link [ref=e225] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110522-CSE-Verizon-Sadu%20Shashank%20Reddy.jpg
+                - link [ref=e227] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110549-CSE-Cisco-Sreenidhi.jpg
+                - link [ref=e229] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110553-CSE-STL-Srija%20Saha.jpg
+                - link [ref=e231] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110570-CSE-Sumana%20Saha-DELOITTE.jpg
+                - link [ref=e233] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110605-CSE-Ernst%26Young-TUMU%20RENU%20SRI.jpg
+                - link [ref=e235] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38110640-CSE-WellsFargo-VenkateshwarS.jpg
+                - link [ref=e237] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38120031-WELLS%20FARGO-Immaculate%20Maria%20Fernando.jpg
+                - link [ref=e239] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38120057-Publicis%20Sapient-Piyush%20Sinha.jpg
+                - link [ref=e241] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38120059-HCL-Pradyotan%20Raju.jpg
+                - link [ref=e243] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/sites/default/files/2022-06/SIST-2022-38120081-IT-Bank%20of%20America-Soundharya%20S.jpg
+        - generic [ref=e247]:
+          - heading "Programme Offered" [level=2] [ref=e248]
+          - generic [ref=e249]:
+            - generic [ref=e251]:
+              - generic [ref=e253]:
+                - img "ug" [ref=e255]
+                - paragraph [ref=e257]:
+                  - generic [ref=e258]: UG
+              - list [ref=e266]:
+                - listitem [ref=e267]: B.E - CSE
+                - listitem [ref=e268]: B.E - CSE with AI
+                - listitem [ref=e269]: B.E - CSE with IoT
+                - listitem [ref=e270]: B.E - CSE with DS
+                - listitem [ref=e271]: B.E - CSE with AI and Robotics
+                - listitem [ref=e272]: B.E - CSE AI and ML
+                - listitem [ref=e273]: B.E - CSE with Block Chain Technology
+                - listitem [ref=e274]: B.E - CSE with Cyber Security
+                - listitem [ref=e275]: B.E - CSE and Business Systems
+                - listitem [ref=e276]: B.Tech - AI and DS
+                - listitem [ref=e277]: B.Tech - IT
+            - generic [ref=e279]:
+              - generic [ref=e281]:
+                - img "PG" [ref=e283]
+                - paragraph [ref=e285]: PG
+              - list [ref=e287]:
+                - listitem [ref=e288]: M.E - CSE
+                - listitem [ref=e289]: M.Sc - Computer Science
+            - generic [ref=e291]:
+              - generic [ref=e293]:
+                - img "phd" [ref=e295]
+                - paragraph [ref=e297]: Ph.D.
+              - list [ref=e299]:
+                - listitem [ref=e300]: Ph.D in Computer Science & Engineering
+        - generic [ref=e301]:
+          - list [ref=e304] [cursor=pointer]:
+            - listitem [ref=e305]:
+              - link "CSE" [ref=e306]:
+                - /url: /department/278
+              - link "IT" [ref=e307]:
+                - /url: /department/287
+          - paragraph [ref=e309]:
+            - generic [ref=e312]:
+              - generic [ref=e313]: Department of Computer Science and Engineering (CSE)
+              - generic [ref=e316]: is one among the leading and oldest departments of the Sathyabama Institute of Science and Technology. The department is reputed for its excellence in teaching and training engineering students for generations since 1987. The department caters Under Graduate, Post Graduate, and Ph.D. courses in all the specialized areas of computing. The department provides B.E. Computer Science and Engineering with NBA accreditation, B.E. Computer Science and Engineering with specialization in Artificial Intelligence, B.E. Computer Science and Engineering with specialization in Data Sciences, B.E. Computer Science and Engineering with specialization in IoT, B.E - Computer Science and Engineering with specialization in Artificial Intelligence and Robotics, B.E - Computer Science and Engineering with specialization in Artificial Intelligence and Machine Learning, B.E - Computer Science and Engineering with specialization in Block Chain Technology, B.E - Computer Science and Engineering with specialization in Cyber Security, and M.E. Computer Science and Engineering programmes. The department of CSE has pioneered in setting education standards par excellence that can be sensed by the presence of alumni in all the leading multinational software firms like Microsoft, Infosys, Oracle, Capgemini, Verizon, Virtusa, Cognizant, Wipro, HCL, etc. The department is enriched with well-qualified, experienced, and dedicated faculty members. Endowed with a futuristic vision of generating sustained quality manpower for the ever-increasing global demand of software firms, the department of CSE is equipped with state-of-the-art facilities like AI Supercomputing facility, Metaverse Studio, Drones and Robotics Experimentarium along with other specialized laboratories to provide excellent and live training for budding engineers.
+        - generic [ref=e319]:
+          - generic [ref=e322]:
+            - generic [ref=e323]:
+              - generic [ref=e324]: 19 +
+              - generic [ref=e325]: State-of-Art Laboratories
+            - generic [ref=e326]:
+              - generic [ref=e327]: 98 +
+              - generic [ref=e328]: Placement Percentage
+            - generic [ref=e329]:
+              - generic [ref=e330]: 2500 +
+              - generic [ref=e331]: Computer Systems
+          - generic [ref=e332]:
+            - heading "Research" [level=2] [ref=e333]
+            - list [ref=e334] [cursor=pointer]:
+              - listitem [ref=e335]: Funded Projects
+              - listitem [ref=e336]: Publications
+              - listitem [ref=e337]: Patents
+            - generic [ref=e343]:
+              - generic [ref=e344]: Funded Projects
+              - paragraph [ref=e346]:
+                - strong [ref=e347]: Funding
+                - text: is the act of providing financial resources, usually in the form of money, or other values such as effort or time, to finance a need, program, and project, usually by an organization or company. Sources of funding include credit, venture capital, donations, grants, savings, subsidies, and taxes.
+          - generic [ref=e350]:
+            - generic [ref=e351]:
+              - generic [ref=e352]: Vision
+              - paragraph [ref=e354]: To be a globally recognized provider of competent, research oriented and socially responsible computer engineers for catering to the various industrial requirements.
+            - generic [ref=e355]:
+              - generic [ref=e356]: Mission
+              - list [ref=e358]:
+                - listitem [ref=e359]: To impart knowledge on fundamentals and emerging thrust areas of Computer Science and Engineering and train in innovation.
+                - listitem [ref=e360]: To collaborate with International and National institutions/organizations in Software Development, Consultancy, R&D and Education.
+                - listitem [ref=e361]: To inculcate the spirit of leadership and entrepreneurial knowledge and skills.
+                - listitem [ref=e362]: To instill values and responsibilities in rendering technological services for the sustainable development of the society.
+          - generic [ref=e364]:
+            - generic [ref=e365]:
+              - generic [ref=e366] [cursor=pointer]: Program Educational Objectives (PEOs)
+              - generic [ref=e367]:
+                - paragraph [ref=e368]: Graduates will be able to
+                - list [ref=e369]:
+                  - listitem [ref=e370]:
+                    - generic [ref=e371]:
+                      - strong [ref=e372]: PEO1
+                      - text: ": Outperform with high degree of technical proficiency and leadership catering to the current industrial needs."
+                    - generic [ref=e373]:
+                      - strong [ref=e374]: PEO2
+                      - text: ": Investigate and resolve research-oriented complex engineering challenges in real time workspace."
+                    - generic [ref=e375]:
+                      - strong [ref=e376]: PEO3
+                      - text: ": Demonstrate professionalism, lifelong learning and contribute towards sustainable development for betterment of society."
+                    - generic [ref=e377]:
+                      - strong [ref=e378]: PEO4
+                      - text: ": Effective collaborators and entrepreneurs towards successful professional growth."
+            - generic [ref=e379]:
+              - generic [ref=e380] [cursor=pointer]: Program Outcomes (POs)
+              - list [ref=e382]:
+                - listitem [ref=e383]:
+                  - paragraph [ref=e384]:
+                    - generic [ref=e385]:
+                      - strong [ref=e386]: "PO1 Engineering Knowledge:"
+                      - text: Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems.
+                - listitem [ref=e387]:
+                  - paragraph [ref=e388]:
+                    - generic [ref=e389]:
+                      - strong [ref=e390]: PO2
+                      - strong [ref=e391]: "Problem Analysis:"
+                      - text: Identify, formulate, review research literature, and analyze complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences
+                - listitem [ref=e392]:
+                  - paragraph [ref=e393]:
+                    - generic [ref=e394]:
+                      - strong [ref=e395]: PO3
+                      - strong [ref=e396]: "Design/Development of Solutions:"
+                      - text: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety, and the cultural, societal, and environmental considerations.
+                - listitem [ref=e397]:
+                  - paragraph [ref=e398]:
+                    - generic [ref=e399]:
+                      - strong [ref=e400]: PO4
+                      - strong [ref=e401]: "Conduct Investigations of Complex Problems:"
+                      - text: Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.
+                - listitem [ref=e402]:
+                  - paragraph [ref=e403]:
+                    - generic [ref=e404]:
+                      - strong [ref=e405]: "PO5 Modern Tool Usage:"
+                      - text: Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modeling to complex engineering activities with an understanding of the limitations.
+                - listitem [ref=e406]:
+                  - paragraph [ref=e407]:
+                    - generic [ref=e408]:
+                      - strong [ref=e409]: PO6
+                      - strong [ref=e410]: "The Engineer and Society:"
+                      - text: Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice
+                - listitem [ref=e411]:
+                  - paragraph [ref=e412]:
+                    - generic [ref=e413]:
+                      - strong [ref=e414]: "PO7 Environment and Sustainability:"
+                      - text: Understand the impact of the professional engineering solutions in societal and environmental contexts, and demonstrate the knowledge of, and need for sustainable development
+                - listitem [ref=e415]:
+                  - paragraph [ref=e416]:
+                    - generic [ref=e417]:
+                      - strong [ref=e418]: "PO8 Ethics:"
+                      - text: Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice.
+                - listitem [ref=e419]:
+                  - paragraph [ref=e420]:
+                    - generic [ref=e421]:
+                      - strong [ref=e422]: PO9
+                      - strong [ref=e423]: "Individual and Teamwork:"
+                      - text: Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings.
+                - listitem [ref=e424]:
+                  - paragraph [ref=e425]:
+                    - generic [ref=e426]:
+                      - strong [ref=e427]: PO10
+                      - strong [ref=e428]: "Communication:"
+                      - text: Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions.
+                - listitem [ref=e429]:
+                  - paragraph [ref=e430]:
+                    - generic [ref=e431]:
+                      - strong [ref=e432]: PO11
+                      - strong [ref=e433]: "Project Management and Finance:"
+                      - text: Demonstrate knowledge and understanding of the engineering and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.
+                - listitem [ref=e434]:
+                  - paragraph [ref=e435]:
+                    - generic [ref=e436]:
+                      - strong [ref=e437]: PO12
+                      - strong [ref=e438]: "Life-Long Learning:"
+                      - text: Recognize the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.
+            - generic [ref=e439]:
+              - generic [ref=e440] [cursor=pointer]: Program Specific Outcomes (PSOs)
+              - list [ref=e442]:
+                - listitem [ref=e443]:
+                  - paragraph [ref=e444]:
+                    - strong [ref=e446]: PSO1
+                    - text: ":"
+                    - strong [ref=e448]: Knowledge Discovery
+                    - generic [ref=e449]: ": To encourage students through industrial projects related to concept extraction, machine learning and big data analytics, related to real world’s applications specific to knowledge discovery."
+                - listitem [ref=e450]:
+                  - paragraph [ref=e451]:
+                    - strong [ref=e453]: PSO2
+                    - text: ":"
+                    - strong [ref=e455]: Leading Engineering Endeavors
+                    - generic [ref=e456]: ": To provide socially acceptable technical solutions to real world problems with the application of IoT and cloud computing techniques for sustainable development relevant to Professional Engineering practice."
+                - listitem [ref=e457]:
+                  - paragraph [ref=e458]:
+                    - strong [ref=e460]: PSO3
+                    - text: ":"
+                    - strong [ref=e462]: Application Development
+                    - generic [ref=e463]: ": Develop system designs and provide solutions for hardware and software requirements."
+            - generic [ref=e464]:
+              - generic [ref=e465] [cursor=pointer]: Department Highlights
+              - list [ref=e467]:
+                - listitem [ref=e468]: The establishment of the state-of-the-art AI Supercomputing Facility, Metaverse Studio, and Drones & Robotics Experimentarium at the Sathyabama Centre for Advanced Studies.
+                - listitem [ref=e469]: Excellent infrastructure with 19 state-of-art laboratories with 4500+ systems of the latest configuration and software.
+                - listitem [ref=e470]: The Department of CSE in collaboration with 10+ IT Professional training institutes and companies established a Pre-incubation unit - Project Innovation and Development Centre (PRIDE) to offer 30+ professional training courses to students.
+                - listitem [ref=e471]: The department has industry collaboration with ORACLE, Cisco, HCL, Space Zone India, NielsenIQ, NASSCOM, RedHat, MultiD Technology, and ExcelR Solutions resulting in certifications, internships, consultancy projects, and funding exceeding 60 Lakhs.
+                - listitem [ref=e472]: Nodal centre of Govt. organizations like ISRO - Indian Institute of Remote Sensing (IIRS) and Virtual Labs – an initiative of the Ministry of Education under the National Mission on Education through ICT, Govt. of India.
+                - listitem [ref=e473]: The department has sponsored research projects and consultancy projects worth Rs.3.48 Crores which includes DST-BDTD, DST SEED, AICTE, and MoES.
+                - listitem [ref=e474]: The department has successfully incubated 5 startups through TBI and Sathyabama Innovation Council.
+                - listitem [ref=e475]: The department under the School of Computing has created a world record for the most number of virtual academic programs (172+ programs) conducted during the pandemic benefiting students, researchers, and faculty members.
+                - listitem [ref=e476]: Faculty from the CSE department holds a Guinness record for the world’s longest title of a book consisting of 27,978 characters.
+                - listitem [ref=e477]: The department has 125+ doctorates specialized in different domains of Computer Science and Engineering.
+                - listitem [ref=e478]: The department has 15+ granted patents and 10 copyrights filed on innovative products of students and faculties.
+                - listitem [ref=e479]: The department holds 49 Books, 275 Book Chapters, and 7 monographs.
+                - listitem [ref=e480]: There are 3797+ publications in refereed journals, a total citation count of 5000 plus, and a cumulative Impact Factor of 127.4 with an h-index of 27. All the final year students are motivated to write research articles on the innovation they had carried out during the project phase.
+                - listitem [ref=e481]: The department has 10+ In-house projects completed and implemented in the department such as Online Feedback System, Project guide selection and evaluation, Alumni Management, Mentor Mentee Portal, On line Student On duty Management etc.
+                - listitem [ref=e482]: The faculty members themselves are actively involved in nourishing their knowledge by attending the courses offered at IIT Kanpur, NIT Surathkal, ISRO, NITTTR, NPTEL, SWAYAM, Microsoft, Udemy, Udacity, Coursera, Google, IBM, etc. and have successfully completed more than 285 NPTEL courses with a few of them topping the category with Gold and Elite Certifications.
+                - listitem [ref=e483]: The department faculty members share their knowledge and expertise not only with our students but also with the entire society by providing Online Video Lectures through YouTube and other Learning Management Systems.
+                - listitem [ref=e484]: The department is a proud member of the following Professional bodies ACM-Student chapter, ACM-Women chapter, IEEE, OWASP-Student chapter, ISTE, CSI, and IEI.
+                - listitem [ref=e485]: The department records the highest student placement of 98.18% for the last academic year. The highest package offered was 50 Lakhs per annum from Motorq Inc.
+                - listitem [ref=e486]: Collaboration with 20+ foreign universities for Semester Abroad Programmes, Student Exchange Programmes, Staff Exchange Programmes, Student Internships Abroad, International Conferences, Knowledge Transformation, and Academic support.
+                - listitem [ref=e487]: International Certification courses from HCL, Capgemini, IBM, Oracle, Microsoft, Red Hat, and Cisco are offered to the students to be industry-ready products.
+                - listitem [ref=e488]: Value Added Courses - Phase-I with 4 courses, Phase-II with 5 courses, and Phase-III with 5 courses like Design Thinking using R Programming, Data Science, Network Engineering, Software Testing, Data Visualization, Cyber Security, Blockchain Technology, Data Structures, etc. are offered to supplement the curriculum for the students.
+                - listitem [ref=e489]: To enrich student skillset and knowledge, the department has initiated various new student clubs like Google Club, Hardware and IoT Club, Technosapiens (AI-ML club), Cybug (Cyber Security club), Robrain (AI-Robotics club), Patterns (Data Science club), Connectors (IoT club), and Cryptzmine (Block chain club). Students were motivated to conduct technical quizzes, workshops, symposiums, seminars, and guest lectures as a part of club activity.
+            - generic [ref=e490]:
+              - generic [ref=e491] [cursor=pointer]: Students
+              - generic [ref=e492]:
+                - paragraph [ref=e493]:
+                  - strong [ref=e494]: Sathyabama Institute of Science and Technology places
+                  - text: emphasize on co-curricular and extracurricular activities These activities are student centered and primarily aims to supplement regular curricular activities.Its goal is to represent the student body in making the study experience as rewarding and enjoyable as possible.
+                - list [ref=e495]:
+                  - listitem [ref=e496]:
+                    - heading [level=4] [ref=e497]:
+                      - link "Academic Calendar" [ref=e498] [cursor=pointer]:
+                        - /url: https://www.sathyabama.ac.in/student/academic-calendar
+                  - listitem [ref=e499]:
+                    - heading [level=4] [ref=e500]:
+                      - link "Student Council" [ref=e501] [cursor=pointer]:
+                        - /url: https://www.sathyabama.ac.in/student/circulars
+                  - listitem [ref=e502]:
+                    - heading [level=4] [ref=e503]:
+                      - link "Course Materials" [ref=e504] [cursor=pointer]:
+                        - /url: https://sist.sathyabama.ac.in/sist_coursematerial/
+                  - listitem [ref=e505]:
+                    - heading [level=4] [ref=e506]:
+                      - link "Scholarship Scheme" [ref=e507] [cursor=pointer]:
+                        - /url: https://www.sathyabama.ac.in/student/scholarship
+                  - listitem [ref=e508]:
+                    - heading [level=4] [ref=e509]:
+                      - link "Advisory Bureau for Higher Studies" [ref=e510] [cursor=pointer]:
+                        - /url: https://www.sathyabama.ac.in/student/advisory-bureau-for-higher-studies
+                  - listitem [ref=e511]:
+                    - heading [level=4] [ref=e512]:
+                      - link "Student Development Cell" [ref=e513] [cursor=pointer]:
+                        - /url: https://www.sathyabama.ac.in/Student_Development_Cell
+                  - listitem [ref=e514]:
+                    - heading [level=4] [ref=e515]:
+                      - link "Student Chapter" [ref=e516] [cursor=pointer]:
+                        - /url: https://www.sathyabama.ac.in/student/student-chapters
+                  - listitem [ref=e517]:
+                    - heading [level=4] [ref=e518]:
+                      - link "Counselling Services" [ref=e519] [cursor=pointer]:
+                        - /url: https://www.sathyabama.ac.in/student/student-counseling-psychological-support-centre
+                  - listitem [ref=e520]:
+                    - heading [level=4] [ref=e521]:
+                      - link "Help Desk" [ref=e522] [cursor=pointer]:
+                        - /url: https://www.sathyabama.ac.in/student/help-desk
+                  - listitem [ref=e523]:
+                    - heading [level=4] [ref=e524]:
+                      - link "Anti Ragging Cell" [ref=e525] [cursor=pointer]:
+                        - /url: https://sist.sathyabama.ac.in/arc/
+                  - listitem [ref=e526]:
+                    - heading [level=4] [ref=e527]:
+                      - link "Women Grievance Cell" [ref=e528] [cursor=pointer]:
+                        - /url: https://www.sathyabama.ac.in/student/women-grievance-cell
+                  - listitem [ref=e529]:
+                    - heading [level=4] [ref=e530]:
+                      - link "SC / ST Cell" [ref=e531] [cursor=pointer]:
+                        - /url: https://www.sathyabama.ac.in/student/sc-st-cell
+                  - listitem [ref=e532]:
+                    - heading [level=4] [ref=e533]:
+                      - link "Industry Institute Interaction Cell" [ref=e534] [cursor=pointer]:
+                        - /url: https://www.sathyabama.ac.in/student/industry-institute%20-interaction-cell
+                  - listitem [ref=e535]:
+                    - heading [level=4] [ref=e536]:
+                      - link "Anti - Discrimination Cell" [ref=e537] [cursor=pointer]:
+                        - /url: https://www.sathyabama.ac.in/student/anti-discrimination-cell
+                  - listitem [ref=e538]:
+                    - heading [level=4] [ref=e539]:
+                      - link "Students Grievance Redressal Cell" [ref=e540] [cursor=pointer]:
+                        - /url: https://grievance.sathyabama.ac.in/grievance/
+                  - listitem [ref=e541]:
+                    - heading [level=4] [ref=e542]:
+                      - link "Student Achievements" [ref=e543] [cursor=pointer]:
+                        - /url: https://www.sathyabama.ac.in/Student_achievement
+                  - listitem [ref=e544]:
+                    - heading [level=4] [ref=e545]:
+                      - link "Student Handbook" [ref=e546] [cursor=pointer]:
+                        - /url: https://www.sathyabama.ac.in/student/student-handbook
+                  - listitem [ref=e547]:
+                    - heading [level=4] [ref=e548]:
+                      - link "Entrepreneurship Development Cell" [ref=e549] [cursor=pointer]:
+                        - /url: https://www.sathyabama.ac.in/entrepreneurship_development_cell
+                  - listitem [ref=e550]:
+                    - heading [level=4] [ref=e551]:
+                      - link "Skill Development Centre" [ref=e552] [cursor=pointer]:
+                        - /url: https://www.sathyabama.ac.in/campus-life/student-zone/skill-development-centre
+                  - listitem [ref=e553]:
+                    - heading [level=4] [ref=e554]:
+                      - link "Internal Complaint Committee" [ref=e555] [cursor=pointer]:
+                        - /url: https://www.sathyabama.ac.in/Internal_Complaint_Committee
+                  - listitem [ref=e556]:
+                    - heading [level=4] [ref=e557]:
+                      - link "NCC/NSS/YRC" [ref=e558] [cursor=pointer]:
+                        - /url: https://www.sathyabama.ac.in/campus-life/ncc/ncc-army
+            - generic [ref=e559]:
+              - generic [ref=e560] [cursor=pointer]: International Relations
+              - generic [ref=e561]:
+                - paragraph [ref=e562]: Centre for Academic Partnership & International Relations is an initiative of Sathyabama Institute of Science and Technology devoted to promote academic alliances with Universities and Institutes at National and International level. The Centre establishes a link through Memorandum of Understanding to facilitate Research Collaboration, Student Exchange Programmes and Faculty Exchange Programmes.
+                - list [ref=e563]:
+                  - listitem [ref=e564]:
+                    - paragraph [ref=e565]:
+                      - link "Read More" [ref=e566] [cursor=pointer]:
+                        - /url: /international-relations/overview
+            - generic [ref=e568]:
+              - generic [ref=e569] [cursor=pointer]: Sathyabama Centre for Advanced Studies (SCAS)
+              - generic [ref=e570]:
+                - paragraph [ref=e571]: "The Sathyabama Centre for Advanced Studies (SCAS) is one of the leading computing centres having state-of-the-art computing facilities, catering to the engrossing demands of high-performance computing, drones and robot capabilities, augmented and virtual reality, and 3D technology for engineering and scientific research. The SCAS facility includes the following centres:"
+                - list [ref=e572]:
+                  - listitem [ref=e573]:
+                    - paragraph [ref=e574]: AI Supercomputing facility
+                  - listitem [ref=e575]:
+                    - paragraph [ref=e576]: Metaverse Studio
+                  - listitem [ref=e577]:
+                    - paragraph [ref=e578]: Drones and Robotics Experimentarium
+                  - listitem [ref=e579]:
+                    - paragraph [ref=e580]: Advanced Characteristics Lab
+                  - listitem [ref=e581]:
+                    - paragraph [ref=e582]: Makerspace
+                  - listitem [ref=e583]:
+                    - paragraph [ref=e584]: Centre for Innovation and Technology Transfer
+                  - listitem [ref=e585]:
+                    - paragraph [ref=e586]: Centre for Academic Partnership & International Relations
+                  - listitem [ref=e587]:
+                    - paragraph [ref=e588]: Media Centre
+                - img "p1" [ref=e589]
+                - paragraph [ref=e590]:
+                  - strong [ref=e592]: AI Supercomputing Facility
+                - paragraph [ref=e593]: The AI supercomputing facility at SCAS is a coalition of computing, graphics, and network. The facility is housed with state-of-the-art GPU computing systems configured with a sophisticated software stack of Artificial Intelligence. The facility has the ability to provide distributed supercomputing environment and is connected by a high-speed network system.
+                - paragraph [ref=e594]:
+                  - strong [ref=e596]: "Specifications:"
+                - paragraph [ref=e597]: NVIDIA RTX 3000 SERIES GPU, HEXA CORE 12 THREAD PROCESSOR WITH 4.3Ghz SPEED, 1 TB STORAGE, 12 GB VRAM, 16 GB DRAM
+                - img "p2" [ref=e598]
+                - paragraph [ref=e599]:
+                  - strong [ref=e601]: Metaverse Studio
+                - paragraph [ref=e602]: The Metaverse studio at SCAS provides a dedicated arena for exploring Augmented Reality (AR) and Virtual Reality (VR) technologies. This studio is equipped with technologies that include software and hardware engine, VR headsets, and workstations to help students and researchers experiment and create innovations in a wide range of industries.
+                - paragraph [ref=e603]:
+                  - strong [ref=e605]: "Specifications:"
+                - paragraph [ref=e606]: OCULUS QUEST (120 GB), AR ENGINE UNREAL ENGINE UNITY 3D HIGH REFRESH RATE AR COMPACTIBLE 55’ DISPLAY
+                - img "p3" [ref=e607]
+                - paragraph [ref=e608]:
+                  - strong [ref=e610]: Drones and Robotics Experimentarium
+                - paragraph [ref=e611]: The Drones and Robotics Experimentarium at SCAS pushes the boundaries of involving students and researchers in working on autonomous drones, rovers and robot capabilities. Technologically advanced programmable drones and rovers perform impressive real-world tasks that build excitement for students especially from specialization background.
+                - paragraph [ref=e612]:
+                  - strong [ref=e614]: "Specifications:"
+                - paragraph [ref=e615]: AI PROGRAMMABLE DRONES (5 Nos.) and AI ROVER WITH 3D SENSORS (5 Nos.)
+                - img "p4" [ref=e616]
+                - paragraph [ref=e617]
+          - generic [ref=e618]:
+            - heading "Insights" [level=2] [ref=e619]
+            - list [ref=e620] [cursor=pointer]:
+              - listitem [ref=e621]: Collaboration and MOU's
+              - listitem [ref=e622]: Facilities
+            - generic [ref=e624]:
+              - paragraph [ref=e625]:
+                - text: A Memorandum of Understanding (
+                - strong [ref=e627]: MoU
+                - text: ) is a formal agreement between two or more parties. Companies and organizations can use
+                - strong [ref=e629]: MoUs
+                - text: to establish official partnerships.
+                - strong [ref=e631]: MoUs
+                - text: are not legally binding but they carry a degree of seriousness and mutual respect, stronger than a gentlemen's agreement.
+              - heading [level=2] [ref=e632]:
+                - strong [ref=e635]: MoUs
+              - paragraph [ref=e636]: Memorandum of Understanding (MoUs) are signed with various industries and institutions to keep pace with cutting-edge technologies. The department has partnered with the following companies and institutions to provide students with real-time projects in order to enrich and enhance their technical skills
+              - img "1" [ref=e637]
+              - heading [level=2] [ref=e638]:
+                - emphasis [ref=e640]:
+                  - strong [ref=e642]: International Collaborations
+                - strong [ref=e645]
+              - paragraph [ref=e646]: The Department of Computer Science and Engineering has signed Memorandum of Understanding with various universities across the world. Semester Abroad Programmes, Student Exchange Programmes, Staff Exchange Programmes, Student Internships Abroad, International Conferences are conducted as a follow up to these MoUs.
+              - list [ref=e647]:
+                - listitem [ref=e648]: New Mexico Tech, USA
+                - listitem [ref=e649]: University of Alaska, USA
+                - listitem [ref=e650]: University of Montana, USA
+                - listitem [ref=e651]: University of Rostock, Germany
+                - listitem [ref=e652]: University of Piaraes, Greece
+                - listitem [ref=e653]: Texas Tech University, USA
+                - listitem [ref=e654]: University of Central Florida, USA
+                - listitem [ref=e655]: Bradley University, USA
+                - listitem [ref=e656]: University of Delorraine, France
+                - listitem [ref=e657]: George Town University, USA
+                - listitem [ref=e658]: Asia Pacific University, Malaysia
+                - listitem [ref=e659]: University of Southern Queensland, Austrailia
+                - listitem [ref=e660]: University Huddersfield, England, United Kingdom
+                - listitem [ref=e661]: VHS-YRG Care Medical Centre, Chennai
+              - paragraph [ref=e662]: A Memorandum of Understanding (MOU) has been signed between Sathyabama Institute of Science and Technology and HackWithIndia on 8th October 2026. This collaboration aims to deliver Industry-Focused training through Hackathons, Innovation Challenges, Technical Workshops and Skill Development Programs. It also enables mentorship and practical learning led by experts from HackWithIndia, while enhancing industry-academia engagement through project-based learning and interactions with industry professionals.
+              - img "eve" [ref=e663]
+          - generic [ref=e665]:
+            - generic [ref=e666]:
+              - generic [ref=e667] [cursor=pointer]: Laboratories
+              - generic [ref=e672]:
+                - paragraph [ref=e673]:
+                  - strong [ref=e674]: Research Lab
+                - img "Research Lab" [ref=e675]
+                - paragraph [ref=e676]: The objectives of Research Lab are to facilitate high quality original scientific research in Computer Science and Engineering, to promote and develop basic and applied scientific research in a laboratory setting, to support ongoing research projects by providing logistical and operational assistance, scientific advisory and training. It also provides custom laboratory services in software product developments.
+                - paragraph [ref=e677]:
+                  - strong [ref=e679]: Programming Lab
+                - img "Programming Lab" [ref=e680]
+                - paragraph [ref=e681]: Computer Programming Lab has been set up with the objective to solve simple problems with operators, programs on conditional control constructs, programs on loops (while, do-while, for), programs using user defined functions and library functions, programs on Files, arrays, matrices (single and multidimensional arrays), programs using DMA, programs on strings, structures.
+                - paragraph
+                - paragraph [ref=e682]:
+                  - strong [ref=e684]: Virtual Computing Lab
+                - img "Virtual Computing Lab" [ref=e685]
+                - paragraph [ref=e686]: The Virtual Computing Lab (VCL) allows faculty and students to remotely access software applications that are not installed on their personal computers. The main benefit is the ability to run these programs "anywhere, anytime", off-campus or on campus, with 24/7 access, and without the need to visit an on-campus computer lab. Students can use the VCL from anywhere provided they have an established and reliable internet connection.
+                - paragraph [ref=e687]:
+                  - strong [ref=e688]: Data Science Lab
+                - img "Data Science Lab" [ref=e689]
+                - paragraph [ref=e690]: The Data Science Lab provides fully dedicated high-speed computational resources in support of the Institute’s analytics educational programs, and for doctoral research in selected areas of Computer Science focused on big data.Our practicum teams work on challenging problems with data requirements typically scaling between 0.5 and 2.0 terabytes. Due to data security and governance requirements, the Institute maintains its own computing infrastructure.
+                - paragraph [ref=e691]:
+                  - strong [ref=e692]: Cloud Computing Lab
+                - img "Cloud Computing Lab" [ref=e693]
+                - paragraph [ref=e694]: The objectives of establishing the Cloud Computing laboratory is to perform experiments related to the following areas using programs, tools and simulation techniques.The laboratory will be used to build programs to implement the following algorithms, test the programs and conduct the experiments by using real-time data.
+                - paragraph [ref=e695]
+                - paragraph [ref=e696]:
+                  - strong [ref=e697]: Centre for Computer Security and Society
+                - img "CE4" [ref=e698]
+                - paragraph [ref=e699]: The Centre for Computer Security and Society is dedicated to cybersecurity research, ethical hacking, and the social side of digital technology. Researchers and students delve into issues of data privacy, cryptography, and secure software development. The lab consists of high-performance machines with Intel i5 processors, 16GB RAM, 4GB NVIDIA GPUs, and 512GB HDDs to facilitate high-end simulations and security tools. It is also a place where cyber-awareness and cyber-resilience can be developed in digital infrastructures.
+                - paragraph [ref=e700]:
+                  - strong [ref=e701]: Design Thinking Lab
+                - img "CSELAB" [ref=e702]
+                - paragraph [ref=e703]: The Design Thinking Lab promotes creativity, innovation, and people-centered problem solving through learning by doing. The lab promotes cross-disciplinary collaboration on real-world issues with iterative and agile approaches and rapid prototyping. With 162 state-of-the-art computer workstations (i5, 16GB RAM, 4GB GPU, 512GB HDD), the lab allows students to create, prototype, and iterate solutions across digital media. It is a driver for fostering design-centric mindsets and entrepreneurial thought. The lab also houses a powerful Lenovo SR530 1U Rack Server. The server features dual Intel Xeon Bronze 3104 6-core processors, 64GB RAM, four 2.5” 2.4TB 10K SAS HDDs, RAID 530-8i, and Lenovo XClarity Enterprise management.
+            - generic [ref=e704]:
+              - generic [ref=e705] [cursor=pointer]: Events
+              - generic [ref=e710]:
+                - paragraph [ref=e711]
+                - paragraph [ref=e712]: Students from the Department of CSE, School of Computing, Sathyabama Institute of Science and Technology participated in the International Student Mobility Program from 21/09/2026 to 27/09/2026 at Adamson University, Manila, Philippines. The program focused on academic collaboration, cultural exchange, innovation and community engagement through expert lectures, workshops and a social innovation project for the Payatas community. The program provided valuable international exposure and strengthened academic ties between the institutions. Dr. P. Ajitha, Professor & Head and Dr. Balapriya, Assistant Professor have also been appointed as Adjunct Professors at Adamson University, Philippines.
+                - img "eve" [ref=e713]
+                - paragraph [ref=e714]
+                - paragraph [ref=e715]: The Industrial Visit to HL Mando Anand, Plant 1, located at SIPCOT Industrial Park, Irungattukottai, Sriperumbudur, was organized on 16.10.2026 to provide students with practical exposure to industrial operations and IT infrastructure. The visit consisted of two informative sessions. The first session focused on the sales process, business-to-business (B2B) operations, and how the company supplies its products to various Original Equipment Manufacturers (OEMs). Students gained insights into business relationships, product sales, and industrial processes. The second session focused on the company's security systems, data centres, and IT infrastructure. Following the sessions, students visited the Plant 1 data centre and gained firsthand experience of its operations. The visit helped students connect theoretical knowledge with real-world industrial practices and understand the role of business operations, cybersecurity, and data centre management in an industrial environment.
+                - img "eve" [ref=e716]
+                - paragraph [ref=e717]: Sathyabama Institute of Science and Technology organized TECHNO SUMMIT ’26 from 24–26 September 2026, witnessing the participation of 4,000 students, including 2,900 internal and 1,100 external participants. The three-day summit featured diverse technical and non-technical competitions across AI, robotics, drones, cybersecurity, engineering design, entrepreneurship, and other emerging domains. A major highlight was Hackgenix, a 24-hour hackathon that encouraged interdisciplinary collaboration, innovative problem-solving, and the development of solutions to real-world challenges. The summit fostered technical excellence, creativity, leadership, teamwork, and holistic student development through engaging competitions and knowledge-sharing opportunities
+                - img "eve" [ref=e718]
+                - paragraph [ref=e719]
+                - paragraph [ref=e720]
+                - paragraph [ref=e721]:
+                  - strong [ref=e724]: "Collaboration with Research Organization:"
+                - paragraph [ref=e725]:
+                  - strong [ref=e726]: Siddarth Chatterjee, Sankara Narayanan and Hari Prasad
+                  - text: under the guidance of
+                  - strong [ref=e727]: Dr. L. Lakshmanan
+                  - text: has developed the “
+                  - strong [ref=e728]: Sathyabama Nano Satellite (On Board Computing)
+                  - text: ” in association with
+                  - strong [ref=e729]: Indian Space Research Organization (ISRO), Government of India
+                  - text: .
+                - img "Prime Minister Narendra Modiji with Sathyabama Students" [ref=e730]
+                - paragraph [ref=e732]: As part of the EPIC Community Project Initiative by IIR, a partnership was established with the Spastic Society of Tamil Nadu, Chennai, on 18 August 2026. The collaboration aims to promote inclusive education, skill development, and community outreach initiatives for persons with special needs. Both institutions expressed their commitment to undertaking joint programs, research activities, and student volunteer initiatives to foster greater social responsibility and contribute to an inclusive and supportive community.
+                - paragraph [ref=e734]: As part of our academic curriculum, we visited the Indian Council of Medical Research–National Institute of Epidemiology (ICMR-NIE), a premier research institute under the Indian Council of Medical Research dedicated to epidemiological research, disease surveillance, and public health. The institute conducts high-impact research, training, and policy support to strengthen disease prevention, healthcare systems, and evidence-based public health practices across India. During the visit, Dr. A. Elangovan, Scientist-G and Head, Division of Computing and Information Science, along with Mr. Sabari from the institute, shared valuable insights into ongoing research activities and demonstrated how computational tools support public health decision-making. The visit provided students with valuable exposure to real-world research applications, enhanced their understanding of interdisciplinary applications of computer science, and encouraged them to explore research and career opportunities in healthcare informatics and data science.
+                - paragraph [ref=e736]: The Department of Computer Science and Engineering, School of Computing, Sathyabama Institute of Science and Technology (SIST), participated in an International Academic Collaboration Programme in Malaysia from 20 to 29 July 2026. The programme provided valuable opportunities for academic interactions, international guest lectures, hands-on technology sessions, research collaboration discussions, and industry exposure through visits and engagements with Universiti Sains Malaysia (USM), Asia Pacific University of Technology & Innovation (APU), Taylor’s University, and International Islamic University Malaysia (IIUM).
+                - paragraph [ref=e738]: The 3rd International Conference on Cognitive Computing and Artificial Intelligence (ICCAI-2026) was held on 27–28 August 2026 at Sathyabama Institute of Science and Technology (Deemed to be University), Chennai, India. The conference was technically co-sponsored by the IEEE Madras Section and the IEEE Computational Intelligence Society. ICCAI-2026 brought together leading researchers, academicians, engineers, and scientists from across the globe to share their expertise and insights into the rapidly evolving fields of Artificial Intelligence, Cognitive Computing, Machine Vision, Computing and Networking, Emerging Technology Trends, Ambient Intelligence, E-Learning, and Quantum Computing. The conference provided a vibrant platform for meaningful discussions and the exchange of innovative ideas, research findings, technological advancements, and future research directions. It fostered collaboration among participants and highlighted emerging opportunities and challenges in these transformative areas of computing and artificial intelligence.
+                - paragraph [ref=e739]
+                - paragraph [ref=e740]: The St. Paul's Block Annexure-1 was inaugurated on 16 July 2026 by the Honourable Chancellor, Dr. Mariazeena Johnson, in the presence of President Dr. Marie Johnson and the Vice Presidents, Ms. Maria Bernadette Arulselvan, Mr. Arulselvan, and Ms. Maria Catherine Johnson, for the students of the Department of Computer Science and Engineering, School of Computing, Sathyabama Institute of Science and Technology. The newly inaugurated academic block houses 520 modern computer systems and provides world-class facilities to support teaching, learning, research, and innovation. The infrastructure includes three modern Lecture Studios with a total of 240 computer systems, smart classrooms, a Generative AI Innovation Lab equipped with 120 computer systems, a Centre for Quantum Computing featuring the latest computing equipment and 120 computer systems, along with faculty cabins, a Dean's Office, and other essential academic amenities. This new facility reflects the Institution's unwavering commitment to providing a world-class learning environment while fostering innovation, advanced research, and excellence in emerging technologies for future-ready engineers.
+                - paragraph [ref=e742]: "Dr. R. M. Gomathi, Associate Professor and Dr. T. Anandhi, Assistant Professor, from the Department of CSE delivered an International Guest Talk on the topic \"From NLP to GenAI: Developing Next-Generation Intelligent Applications\" organised by Taylor's University, Malaysia on 25.06.2026"
+                - paragraph [ref=e744]: On 3 July 2026, the SWE-Chennai Affiliate Award Ceremony was conducted at the Soundarabhai Auditorium to recognise outstanding contributions and achievements. The event brought together academicians, industry experts, and distinguished guests to celebrate excellence and professional accomplishments. Participants were honoured with awards for their dedication, innovation, and commitment to advancing education and technology. The ceremony also provided an opportunity for knowledge sharing and strengthening collaborations between academia and industry. The event concluded successfully with appreciation for the awardees and organisers, inspiring continued excellence and encouraging future contributions to the engineering and technology community.
+                - paragraph [ref=e746]: "The Department of Computer Science and Engineering, School of Computing, Sathyabama Institute of Science and Technology (SIST), Chennai, organized a two-day INSPIRE 2.0 “SparkUp Program: Building a Future-Ready Workforce with Employability Skills for Industry 4.0,” in association with the Asia Society for Social Improvement and Sustainable Transformation (ASSIST), Philippines, and the ASSIST Development Foundation, India, on January 8 and 9, 2026. The INSPIRE 2.0 program was successfully inaugurated at SIST, marking the first INSPIRE 2.0 program of 2026. The inauguration ceremony saw enthusiastic participation from faculty members and students, setting a strong and inspiring start to the INSPIRE 2.0 journey."
+                - paragraph [ref=e748]: The International Seminar on “Multimodal Generative AI”, organized by the School of Computing, Department of CSE, Sathyabama Institute of Science and Technology, provided valuable insights into generative AI and was delivered by Dr. R. Vedhapriyavadhana from the University of the West of Scotland, London. The seminar focused on how multimodal generative AI systems integrate and process multiple data modalities such as text, images, audio, and video to generate intelligent, context-aware outputs. Participants gained a strong conceptual understanding of the principles behind generative models and their real-world impact.
+                - paragraph [ref=e749]
+                - paragraph [ref=e751]: The Department of Computer Science and Engineering, School of Computing, Sathyabama Institute of Science and Technology, successfully organized a LeetCode Forum on “Problem Solving Techniques – Where Logic Meets Creativity” on February 2, 2026, from 9:30 AM to 11:00 AM at the Web 3 Lab, St. Paul's Block. The session aimed to enhance students’ logical thinking and coding problem-solving skills through structured approaches and real-time problem-solving discussions. The forum provided valuable insights into algorithmic thinking, efficient coding practices, and competitive programming strategies. The event drew 117 students, making it highly interactive and engaging. Overall, the program was well received and significantly strengthened students’ problem-solving skills and their interest in coding platforms such as LeetCode.
+                - paragraph [ref=e753]: The Department of Computer Science and Engineering, School of Computing, Sathyabama Institute of Science and Technology, successfully organized a seminar on “Explainable AI”, the session was led by Ms.Aarthi B, Assistant Professor, Senior Grade 1 Faculty of VIT-Chennai, who shared insights into the need for transparency and interpretability in AI systems. The session clearly explained core concepts of Explainable AI and highlighted its role in building trust, accountability, and ethical AI solutions. The event brought together 2nd and 3rd-year students, through clear explanations and practical examples, students gained a better understanding of how complex AI models can be made more understandable. Students also gained insights into real-time applications and practical use cases of Explainable AI, including libraries like LIME and SHAP. The facilitator maintained a slow-paced, clear approach, ensuring the algorithms' workings were explained with reasoning.
+                - paragraph [ref=e755]
+                - paragraph [ref=e756]: Our college visit provided Class 11 and 12 students from computer science and maths-bio groups with direct exposure to higher education, aiming to inspire their academic and career paths. The program started with a welcome from the Dean, School of Computing, Dr. L. Lakshmanan, the day featured diverse sessions including CAREER COMPASS, AI workshops, technical quizzes, a project expo, and interactive events like JAM and Techno Walk. In honour of the visiting girl’s school, we also commemorated the International Day of the Girl Child, highlighting the significance of empowering young women. Throughout, the students displayed keen enthusiasm and joyful engagement in learning new technologies, actively participating in all activities. To encourage their competitive spirit, we awarded small gifts, making the visit both motivating and memorable.
+                - paragraph [ref=e758]: The Tambaram City Traffic Police Department recently hosted a Traffic Rules Awareness Program to promote responsible road usage. Officers educated citizens on essential rules like helmet and seatbelt use, avoiding phone distractions, and adhering to speed limits. Through real-life scenarios, they illustrated how minor negligence can cause major accidents. To encourage safer practices, helmets were distributed as tokens of awareness. The session emphasized using pedestrian crossings, obeying signals, and cultivating patience and discipline on the road. With active participation from students and the public, the program reinforced that road safety is a shared responsibility vital for saving lives.
+                - paragraph [ref=e759]
+                - paragraph [ref=e761]: The Department of Computer Science and Engineering, Sathyabama Institute of Science and Technology, organized an interactive International hands-on workshop on Emotional Intelligence (Self Awareness & Awareness of others Conflict Management” for CSE students. The session aimed to help students understand the importance of self-awareness, empathy, emotional control, and effective conflict resolution—skills essential for personal and professional success in today’s dynamic world.
+                - paragraph [ref=e763]: Department of Computer Science and Engineering has organized a Seminar named “RoboSquid Showdown” on 15-07-2025 and 16-07-2025. Mr. Ganesh Rajendran, MD from AIRobo Infinity, has brought together experts, startups, and tech enthusiasts to explore cutting-edge developments in artificial intelligence and robotics. The event featured keynote speeches, live demos, and panel discussions on automation, machine learning, and next-gen robotics. Attendees gained insights into the future of intelligent machines across industries like healthcare, manufacturing, and space exploration. Around 120 students have benefited from this event.
+                - paragraph [ref=e765]: On September 4, 2025, 49 second-year B.E. (CSE) students and two faculty members went on an industrial visit to the TANSAM (Tamil Nadu Smart and Advanced Manufacturing Centre). The visit began at 10:45 AM with a welcome and an overview of TANSAM's mission to upskill the manufacturing workforce. Students toured specialized labs, including those for Predictive Analytics, Smart Factory, and AR/VR/MR Research. They also participated in hands-on demonstrations of technologies like collaborative robotics (cobots), AR/VR medical simulations, and automation systems.
+                - paragraph [ref=e767]
+                - paragraph [ref=e768]: "On 26-8-2025, an outreach program on \"Edutech: Education Through Technology\" was held at Jaigopal Garodia Government Girls School. The program was attended by 179 students from the 12th grade (Computer Science and Bio-Math group). The school's headmistress, Ms. Thamilarasi Kannan, welcomed the participants before handing the session over to the program's organizers. The event included various activities, such as career orientation, a technical quiz, and games. Students participated enthusiastically in all the activities."
+                - paragraph [ref=e770]
+                - paragraph [ref=e771]: "The Department of Computer Science and Engineering, School of Computing, Sathyabama Institute of Science and Technology (SIST), Chennai, organized a two-day INSPIRE 2.0 “SparkUp Program: Building a Future-Ready Workforce with Employability Skills for Industry 4.0,” in association with the Asia Society for Social Improvement and Sustainable Transformation (ASSIST), Philippines, and the ASSIST Development Foundation, India, on January 8 and 9, 2026. The INSPIRE 2.0 program was successfully inaugurated at SIST, marking the first INSPIRE 2.0 program of 2026. The inauguration ceremony saw enthusiastic participation from faculty members and students, setting a strong and inspiring start to the INSPIRE 2.0 journey."
+                - img "cse1" [ref=e772]
+                - paragraph [ref=e773]: The International Seminar on “Multimodal Generative AI”, organized by the School of Computing, Department of CSE, Sathyabama Institute of Science and Technology, provided valuable insights into generative AI and was delivered by Dr. R. Vedhapriyavadhana from the University of the West of Scotland, London. The seminar focused on how multimodal generative AI systems integrate and process multiple data modalities such as text, images, audio, and video to generate intelligent, context-aware outputs. Participants gained a strong conceptual understanding of the principles behind generative models and their real-world impact.
+                - img "cse2" [ref=e774]
+                - paragraph [ref=e775]: The Cyber Safety Outreach Program was successfully conducted on 30 January 2026 at Thanthai Periyar Government Higher Secondary School, Madipakkam—the program aimed to create awareness among school students about safe and responsible use of digital technologies. The session saw active student participation and was both informative and engaging. The outreach program served as a valuable learning experience for the team, as well as for the students. Interactive methods such as quizzes, real-life case studies, cyber safety riddles, and group discussions were used to explain key concepts related to online safety, digital risks, and preventive measures. The students showed great enthusiasm and actively participated in all activities, making the session lively and enjoyable. Their curiosity and responses reflected a strong interest in understanding cyber safety issues relevant to their daily digital usage.
+                - img "cse4" [ref=e776]
+                - paragraph [ref=e777]
+                - paragraph [ref=e778]: The Department of Computer Science and Engineering, School of Computing, Sathyabama Institute of Science and Technology, successfully organized a LeetCode Forum on “Problem Solving Techniques – Where Logic Meets Creativity” on February 2, 2026, from 9:30 AM to 11:00 AM at the Web 3 Lab, St. Paul's Block. The session aimed to enhance students’ logical thinking and coding problem-solving skills through structured approaches and real-time problem-solving discussions. The forum provided valuable insights into algorithmic thinking, efficient coding practices, and competitive programming strategies. The event drew 117 students, making it highly interactive and engaging. Overall, the program was well received and significantly strengthened students’ problem-solving skills and their interest in coding platforms such as LeetCode.
+                - img "cse6" [ref=e779]
+                - paragraph [ref=e780]: The Department of Computer Science and Engineering, School of Computing, Sathyabama Institute of Science and Technology, successfully organized a seminar on “Explainable AI”, the session was led by Ms.Aarthi B, Assistant Professor, Senior Grade 1 Faculty of VIT-Chennai, who shared insights into the need for transparency and interpretability in AI systems. The session clearly explained core concepts of Explainable AI and highlighted its role in building trust, accountability, and ethical AI solutions. The event brought together 2nd and 3rd-year students, through clear explanations and practical examples, students gained a better understanding of how complex AI models can be made more understandable. Students also gained insights into real-time applications and practical use cases of Explainable AI, including libraries like LIME and SHAP. The facilitator maintained a slow-paced, clear approach, ensuring the algorithms' workings were explained with reasoning.
+                - img "cse8" [ref=e781]
+                - paragraph [ref=e782]:
+                  - link [ref=e783] [cursor=pointer]:
+                    - /url: https://www.sathyabama.ac.in/cse_events_arch
+                    - strong [ref=e785]: "Events - Archive1: Click here"
+                - paragraph [ref=e786]:
+                  - link [ref=e787] [cursor=pointer]:
+                    - /url: https://www.sathyabama.ac.in/sites/default/files/2025-12/Events_Archive-2.pdf
+                    - strong [ref=e789]: "Events - Archive2: Click here"
+            - generic [ref=e790]:
+              - generic [ref=e791] [cursor=pointer]: Frontier Lecture Series
+              - generic [ref=e796]:
+                - paragraph [ref=e797]:
+                  - strong [ref=e798]: Eminent personalities from abroad
+                  - text: and other parts of India are invited to provide frontier lecture series in order
+                  - strong [ref=e799]: to enlighten our students in the recent technologies
+                - img "Frontier Lecture Series" [ref=e800]
+                - paragraph [ref=e801]:
+                  - strong [ref=e803]: Guest lectures
+                - paragraph [ref=e804]:
+                  - text: The industrial experts are invited. They enlighten our students on latest developments relevant to their field of study. This gives them
+                  - strong [ref=e805]: updated knowledge
+                  - text: ", keeps them abreast of"
+                  - strong [ref=e806]: latest technology
+                  - text: and motivates them
+                  - strong [ref=e807]: to excel in their field
+                  - text: . Having framed an industry oriented curriculum, every semester industry experts (in that specific area) are identified and requested to deliver not only the guest lecturers but also hands on training for our students.
+                - img "Guest Lecture on March 3, 2020 for CSE students" [ref=e808]
+                - paragraph [ref=e809]:
+                  - text: Guest Lecture on "
+                  - strong [ref=e810]: Data Science"
+                  - text: on March 3, 2020 for CSE students.
+                - img "March 4, 2020" [ref=e811]
+                - paragraph [ref=e812]:
+                  - text: Guest Talk about
+                  - strong [ref=e813]: "\"Latest Emerging Trends in IT\""
+                  - text: on March 4, 2020
+                - img "Jan 27 2020 guest lecture" [ref=e814]
+                - paragraph [ref=e815]:
+                  - text: Guest Lecture on
+                  - strong [ref=e816]: "\"Data Science\""
+                  - text: on January 27, 2020
+                - img "August 31 2019 Guest Lecture" [ref=e817]
+                - paragraph [ref=e818]:
+                  - text: Guest Lecture on
+                  - strong [ref=e819]: "\"Cloud Computing\""
+                  - text: Issues on August 31, 2019
+                - img "August 30 2019 Guest Lecture" [ref=e820]
+                - paragraph [ref=e821]:
+                  - text: Guest Lecture on
+                  - strong [ref=e822]: "\"Cloud Computing and Infrastructure\""
+                  - text: for CSE Final Year students on August 30, 2019
+                - img "Mr. Jayakumar Kapali,Chief ExecutiveDirector" [ref=e823]
+                - paragraph [ref=e824]:
+                  - generic [ref=e825]:
+                    - text: Faculty of Computing organized a
+                    - strong [ref=e826]: Power Lecture
+                    - text: on 8
+                  - superscript [ref=e827]: th
+                  - generic [ref=e828]:
+                    - text: September 2016 by
+                    - strong [ref=e829]: Mr. Jayakumar Kapali,Chief ExecutiveDirector
+                    - text: "- Technical and Projects at I"
+                    - strong [ref=e830]: ndiaDirect Web Services Limited
+                    - text: ", Chennai on topic \""
+                    - strong [ref=e831]: Network Security
+                    - text: "\". He explained the possible security threats and how to secure the network. Second year and third year CSE and IT students participated and the lecture was very interactive and informative."
+            - generic [ref=e832]:
+              - generic [ref=e833] [cursor=pointer]: Professional Activities
+              - generic [ref=e838]:
+                - paragraph [ref=e839]:
+                  - strong [ref=e841]: Professional Societies/Chapters and Organizing Engineering Events
+                - paragraph [ref=e842]
+                - paragraph [ref=e843]: The IEEE event titled "NETWORKING MIXER" had diverse domains, interaction, and introduction of the participants who shared common interests. The session focused on building professional relationships and expanding our network. Team-building exercises fostered collaboration, trust, and effective communication. The participants discussed professional growth through mentorship and peer learning opportunities. The event emphasized career advancement through meaningful networking. Overall, it was a valuable experience that strengthened our IEEE community.
+                - paragraph [ref=e845]: The Department of Computer Science and Engineering, in association with the Sathyabama Society of Women Engineers (SWE) Student Chapter, hosted "She Meets SWE" to introduce aspiring female engineers to the SWE community. Ms. Gowri Manohari, Assistant Professor-CSE and Industry Liaison-SIST SWE, led the session. She highlighted SWE's mission to empower women in STEM and detailed various opportunities, including mentorship programs, technical workshops, and networking events. The session brought together students from various departments, encouraging them to connect and collaborate. It successfully launched a new journey of empowerment and growth for all attendees.
+                - paragraph [ref=e847]
+                - paragraph [ref=e848]: Department of Computer Science and Engineering is the member of CSI, IEEE and ISTE chapters. The objective of these chapters is to organize workshops, seminars, conventions, and technical talks for the benefit of our students.
+                - img "CSI Chapter" [ref=e849]
+                - paragraph [ref=e850]:
+                  - strong [ref=e852]: CSI Chapter program on “Technology Trends and Career Management”
+                - table [ref=e853]:
+                  - rowgroup [ref=e854]:
+                    - row [ref=e855]:
+                      - cell [ref=e856]:
+                        - img "Computer Society of India" [ref=e857]
+                      - cell [ref=e858]:
+                        - strong [ref=e860]: Computer Society of India
+                    - row [ref=e861]:
+                      - cell [ref=e862]:
+                        - img "IEEE" [ref=e863]
+                      - cell [ref=e864]:
+                        - strong [ref=e866]: Institute of Electrical and Electronics Engineers
+                    - row [ref=e867]:
+                      - cell [ref=e868]:
+                        - img "ISTE" [ref=e869]
+                      - cell [ref=e870]:
+                        - strong [ref=e872]: Indian Society for Technical Education
+                - paragraph [ref=e873]:
+                  - strong [ref=e875]: "IEEE STUDENT BRANCH (CODE: 36301)"
+                - paragraph [ref=e876]:
+                  - text: IEEE Student Chapter was established in the year 1999. The IEEE student Branch of our institution received certificate of appreciation for “
+                  - strong [ref=e878]: Largest Membership”
+                  - text: in the year 2012 and 2013 consecutively. In addition, the branch has received certificate of appreciation for organizing activities towards advancement of IEEE and Engineering professions during the year 2010
+                - img "IEEE STUDENT BRANCH" [ref=e879]
+                - paragraph [ref=e880]
+            - generic [ref=e881]:
+              - generic [ref=e882] [cursor=pointer]: Certification Courses
+              - generic [ref=e887]:
+                - paragraph [ref=e888]: CSE Department conducts various certification programmes such as CCNA through Cisco Academy, RHCE through Redhat Academy, IoT certification, VMWare, Cloud Computing and a lot more certifications.
+                - img "Cisco Lab" [ref=e889]
+                - paragraph [ref=e890]:
+                  - strong [ref=e891]: Cisco Class
+                  - text: commenced on Sep 7, 2019 Saturday from 9.00 am to 1.00 pm
+                - img "Redhat Academy" [ref=e892]
+                - paragraph [ref=e893]:
+                  - text: Department of Computer science and Engineering along with Advantage Pro signed MoU with
+                  - strong [ref=e894]: Redhat Academy
+                  - text: and Conducting
+                  - strong [ref=e895]: Red hat Linux Certification Course
+                  - text: for the UG/PG Students.Third batch of Linux Certification Course started on July 2019 with 48 Registered Students
+                - img "Raspberry Pi Lab" [ref=e896]
+                - paragraph [ref=e897]:
+                  - strong [ref=e898]: Workshop on Raspberry pi 3
+                  - text: "- Mr.Nirmal Sharavanan, Breathe Electonics on 29th and 30th January 2019."
+                - img "VmWare2" [ref=e899]
+                - paragraph [ref=e900]
+                - paragraph
+                - paragraph [ref=e901]:
+                  - text: School of Computing has signed MOU with
+                  - strong [ref=e902]: VMware
+                  - text: for establishing the Center of Excellence. As an outcome of the MOU, the experts from the industry are conducting training programs and certification courses on
+                  - strong [ref=e903]: Virtualization
+                  - text: and
+                  - strong [ref=e904]: Cloud Computing
+                  - text: technologies to the students of CSE, IT and ECE.
+                - paragraph [ref=e905]:
+                  - strong [ref=e906]: NPTEL/UDEMY/UDACITY COURSES
+                  - text: Our students have attended courses in NPTEL/Udemy and udacity and have successfully completed the course. The following are some of the student with ELITE certification in NPTEL courses attended.
+                - table [ref=e907]:
+                  - rowgroup [ref=e908]:
+                    - row [ref=e909]:
+                      - cell [ref=e910]:
+                        - paragraph [ref=e911]:
+                          - link [ref=e912] [cursor=pointer]:
+                            - /url: https://www.google.com/url?q=http://s.no/&sa=D&ust=1584350954869000&usg=AFQjCNH5DgwbjhYNvIgHzPoD5mbPY2xY5g
+                            - strong [ref=e915]: S.No
+                      - cell [ref=e916]:
+                        - paragraph [ref=e917]:
+                          - strong [ref=e920]: Batch
+                      - cell [ref=e921]:
+                        - paragraph [ref=e922]:
+                          - strong [ref=e925]: Roll No.
+                      - cell [ref=e926]:
+                        - paragraph [ref=e927]:
+                          - strong [ref=e930]: Name of the Student
+                      - cell [ref=e931]:
+                        - paragraph [ref=e932]:
+                          - strong [ref=e935]: NPTEL Course Title
+                      - cell [ref=e936]:
+                        - paragraph [ref=e937]:
+                          - strong [ref=e940]: Secured %
+                    - row [ref=e941]:
+                      - cell "1" [ref=e942]:
+                        - paragraph [ref=e943]:
+                          - generic [ref=e944]: "1"
+                      - cell "2016-2020" [ref=e945]:
+                        - paragraph [ref=e946]:
+                          - generic [ref=e947]: 2016-2020
+                      - cell "16SCS1619" [ref=e948]:
+                        - paragraph [ref=e949]:
+                          - generic [ref=e950]: 16SCS1619
+                      - cell "Harika Puppala" [ref=e951]:
+                        - paragraph [ref=e952]:
+                          - generic [ref=e953]: Harika Puppala
+                      - cell "Programming, Data structures and algorithms using Python" [ref=e954]:
+                        - paragraph [ref=e955]:
+                          - generic [ref=e956]: Programming, Data structures and algorithms using Python
+                      - cell "ELITE" [ref=e957]:
+                        - paragraph [ref=e958]:
+                          - generic [ref=e959]: ELITE
+                    - row [ref=e960]:
+                      - cell "2" [ref=e961]:
+                        - paragraph [ref=e962]:
+                          - generic [ref=e963]: "2"
+                      - cell "2016-2020" [ref=e964]:
+                        - paragraph [ref=e965]:
+                          - generic [ref=e966]: 2016-2020
+                      - cell "16SCS1612" [ref=e967]:
+                        - paragraph [ref=e968]:
+                          - generic [ref=e969]: 16SCS1612
+                      - cell "Praneeth Reddy" [ref=e970]:
+                        - paragraph [ref=e971]:
+                          - generic [ref=e972]: Praneeth Reddy
+                      - cell "Data structure and algorithms using Python" [ref=e973]:
+                        - paragraph [ref=e974]:
+                          - generic [ref=e975]: Data structure and algorithms using Python
+                      - cell "ELITE" [ref=e976]:
+                        - paragraph [ref=e977]:
+                          - generic [ref=e978]: ELITE
+                    - row [ref=e979]:
+                      - cell "3" [ref=e980]:
+                        - paragraph [ref=e981]:
+                          - generic [ref=e982]: "3"
+                      - cell "2016-2020" [ref=e983]:
+                        - paragraph [ref=e984]:
+                          - generic [ref=e985]: 2016-2020
+                      - cell "16scs1556" [ref=e986]:
+                        - paragraph [ref=e987]:
+                          - generic [ref=e988]: 16scs1556
+                      - cell "Pannala Sai Varun" [ref=e989]:
+                        - paragraph [ref=e990]:
+                          - generic [ref=e991]: Pannala Sai Varun
+                      - cell "Programming in c++" [ref=e992]:
+                        - paragraph [ref=e993]:
+                          - generic [ref=e994]: Programming in c++
+                      - cell "ELITE" [ref=e995]:
+                        - paragraph [ref=e996]:
+                          - generic [ref=e997]: ELITE
+                    - row [ref=e998]:
+                      - cell "4" [ref=e999]:
+                        - paragraph [ref=e1000]:
+                          - generic [ref=e1001]: "4"
+                      - cell "2015-2019" [ref=e1002]:
+                        - paragraph [ref=e1003]:
+                          - generic [ref=e1004]: 2015-2019
+                      - cell "15SIT965" [ref=e1005]:
+                        - paragraph [ref=e1006]:
+                          - generic [ref=e1007]: 15SIT965
+                      - cell "Sundhari.G" [ref=e1008]:
+                        - paragraph [ref=e1009]:
+                          - generic [ref=e1010]: Sundhari.G
+                      - cell "Cloud Computing" [ref=e1011]:
+                        - paragraph [ref=e1012]:
+                          - generic [ref=e1013]: Cloud Computing
+                      - cell "ELITE" [ref=e1014]:
+                        - paragraph [ref=e1015]:
+                          - generic [ref=e1016]: ELITE
+                    - row [ref=e1017]:
+                      - cell "5" [ref=e1018]:
+                        - paragraph [ref=e1019]:
+                          - generic [ref=e1020]: "5"
+                      - cell "2015-2019" [ref=e1021]:
+                        - paragraph [ref=e1022]:
+                          - generic [ref=e1023]: 2015-2019
+                      - cell "15SIT816" [ref=e1024]:
+                        - paragraph [ref=e1025]:
+                          - generic [ref=e1026]: 15SIT816
+                      - cell "Priyadharshini.J" [ref=e1027]:
+                        - paragraph [ref=e1028]:
+                          - generic [ref=e1029]: Priyadharshini.J
+                      - cell "Cloud Computing" [ref=e1030]:
+                        - paragraph [ref=e1031]:
+                          - generic [ref=e1032]: Cloud Computing
+                      - cell "ELITE" [ref=e1033]:
+                        - paragraph [ref=e1034]:
+                          - generic [ref=e1035]: ELITE
+                    - row [ref=e1036]:
+                      - cell "6" [ref=e1037]:
+                        - paragraph [ref=e1038]:
+                          - generic [ref=e1039]: "6"
+                      - cell "2015-2019" [ref=e1040]:
+                        - paragraph [ref=e1041]:
+                          - generic [ref=e1042]: 2015-2019
+                      - cell "15SIT811" [ref=e1043]:
+                        - paragraph [ref=e1044]:
+                          - generic [ref=e1045]: 15SIT811
+                      - cell "Lidia Violet A" [ref=e1046]:
+                        - paragraph [ref=e1047]:
+                          - generic [ref=e1048]: Lidia Violet A
+                      - cell "Cloud Computing" [ref=e1049]:
+                        - paragraph [ref=e1050]:
+                          - generic [ref=e1051]: Cloud Computing
+                      - cell "ELITE" [ref=e1052]:
+                        - paragraph [ref=e1053]:
+                          - generic [ref=e1054]: ELITE
+                - img "Redhat Academy RHCSA Exam" [ref=e1055]
+                - paragraph [ref=e1056]: REDHAT RHCSA – Certfication Exam @ Sathyabama
+            - generic [ref=e1057]:
+              - generic [ref=e1058] [cursor=pointer]: Semester Abroad Programmes
+              - generic [ref=e1063]:
+                - paragraph [ref=e1064]: Our students are sent for Semester Abroad Programme and Internships to various universities abroad. So far 4 batches of students have taken up semester abroad programme in Asia Pacific University, Malaysia; one student did his internship in Stevens University, USA. Students from other University also visit us as a part of student exchange programme.
+                - img "Internship at Stevens Institute of Technology, USA" [ref=e1065]
+                - paragraph [ref=e1066]: Students from Pre-final Year of Computer Science Engineering and Pre-final Year of Mechanical Engineering participated in Internship at Stevens Institute of Technology, USA from June 2017 - July 2017. They completed their internship courses on Data Analytics and 3D Printing at Host University.
+                - img "University of Texas" [ref=e1067]
+                - paragraph [ref=e1068]: III year CSE student Anurag Kumar, and IV year CSE students, Karthik Reddy and Viswas Puli are undergoing Spring internship in the University of Texas at Dallas, USA in the months of January /February, 2020.
+                - img "Semester Abroad Programme at Asia Pacific University" [ref=e1069]
+                - paragraph [ref=e1070]: Students from Pre-final Year of Computer Science Engineering and Pre-final Year of Information Technology participated in Semester Abroad Programme at Asia Pacific University, Malaysia from October 2018 - February 2019. They completed their odd semester for the Academic Year 2018 - 2019 in Malaysia.
+                - img "Our Students at National University of Singapore" [ref=e1071]
+                - paragraph [ref=e1072]: Students from Final Year of Computer Science Engineering and Final Year of Electronics & Communication Engineering participated in Internship at the National University of Singapore, Singapore in June 2019.
+                - img "Joshua Rodrigues UT Dallas" [ref=e1073]
+                - paragraph [ref=e1074]: Joshua Rodigues and Nachketh Raju at University of Texas Dallas, Internship abroad program in July 2019.
+                - heading "Student Exchange Programmes" [level=3] [ref=e1075]
+                - img "Summer School Certification" [ref=e1076]
+                - paragraph [ref=e1077]: Summer School certification programme for the students of Ahmad Dahlan University, Indonesia on “Cloud Computing” as part of Student Exchange Programme from 30th June 2017 to 15th July 2017.
+                - heading "Faculty Exchange Programmes" [level=3] [ref=e1078]
+                - img "University of Mendoza" [ref=e1079]
+                - paragraph [ref=e1080]:
+                  - strong [ref=e1081]: Dr S. Murugan
+                  - text: and
+                  - strong [ref=e1082]: Mr R.Sethuraman
+                  - text: ", from the Department of Computer Science and Engineering,School of Computing handling classes for the Post Graduate and Research Students at the"
+                  - strong [ref=e1083]: University of Mendoza, Argentina
+                  - text: under faculty exchange programme for a period of two weeks. (b) The faculty members made a detailed presentation about our Institution in the initial meeting held with the President, Vice President and the Deans of the University.The University representatives were impressed with our Institution's activities and expressed their willingness to have more collaborative activities with us in the future.
+                - img "GCMT" [ref=e1084]
+                - paragraph [ref=e1085]: The team constituting Dr. B. Bharathi, Dr. S. Vigneshwari, Dr. S. Ashok Kumar, Dr. R. Subhashini and Dr. A. SivaSangari from Department of Computer Science and Engineering represented the Institution for conference GCMT’ 2018 at Asia Pacific University, Malaysia.
+                - img "Bangladesh" [ref=e1086]
+                - paragraph [ref=e1087]: Dr.A. Jesudoss , Associate Professor from CSE deparment visited Daffodil International University, Dhaka, Bangladesh as part of Faculty Exchange programme from 30th Semptember to 4th October 2019.
+                - paragraph [ref=e1088]:
+                  - strong [ref=e1089]: Visiting Faculty from Foreign Universities
+                - img "Ling Wang" [ref=e1090]
+                - paragraph [ref=e1091]: Dr. Ling Tok Wang, Professor, National University of Singapore, offered course to III year students on “Advanced Databases” from 27th April to 1st May 2017.
+                - img "Dr. Jakir Hossen" [ref=e1092]
+                - paragraph [ref=e1093]: Dr. Jakir Hossen, Professor, Computer Science, Multimedia University, Malaysia on “Soft Computing Techniques” from 2nd Sep 2017 to 30th Sep 2017.
+                - img "Professor Wilson, Grupo Unis, Brazil" [ref=e1094]
+                - paragraph [ref=e1095]: "Professor Wilson M Faria from UNIS, Brazil has conducted one week hands-on workshop on \"Soil Data Science: Mapping and Analysis\" from 27th January,2020 – 1st Feb, 2020 for the CSE students of Sathyabama Institute of Science & Technology as a part of Faculty Exchange Programme."
+                - img "Faculty Interaction" [ref=e1096]
+                - paragraph [ref=e1097]: Faculty Interaction Session with Prof. Wilson M Faria from Grupo Unis, Brazil
+                - img "Summer School Certification, University of Texas, Dallas" [ref=e1098]
+                - paragraph [ref=e1099]: Our students have attended Summer School on Machine Learning, Big Data, Artificial Intelligence at University of Texas, Dallas,USA in the month of June/July 2020 through International Research Centre, Sathyabama.
+                - img "Dr. Rusydi Umar, Professor, Universitas Ahmad Dahlan" [ref=e1100]
+                - paragraph [ref=e1101]: Dr Rusydi Umar, Professor, Universitas Ahmad Dahlan, Indonesia visited our School of Computing along with their Students and had classes on Cloud Computing to June 2017 - July 2017.
+            - generic [ref=e1102]:
+              - generic [ref=e1103] [cursor=pointer]: Placement
+              - generic [ref=e1108]:
+                - heading "Our Top Recruiters" [level=3] [ref=e1109]
+                - img "Our Top Recruiters" [ref=e1110]
+                - paragraph [ref=e1111]: Our student Mr Sudharshan Parthasarathy (CSE 2020-24) got placed at Virtusa with a package of 45.59 Lakhs per annum.
+                - img "1" [ref=e1112]
+                - paragraph [ref=e1113]: Our student Mr Kannan R (CSE-AI) got placed in Motorq, Inc. for the highest package of 50 Lakhs per Annum
+                - img "1" [ref=e1114]
+                - paragraph [ref=e1115]: Our students got placed in Human Resocia for a package of 18 Lakhs per annum.
+                - img "Nuclei" [ref=e1116]
+                - paragraph [ref=e1117]:
+                  - text: Our students
+                  - strong [ref=e1118]: Mr. Praneeth Reddy
+                  - text: and
+                  - strong [ref=e1119]: Mr. Akash Sareen
+                  - text: got placed in
+                  - strong [ref=e1120]: Nuclei
+                  - text: for a package of
+                  - strong [ref=e1121]: 16 Lakhs per annum.
+                - img "Amazon Placed CSE Students" [ref=e1122]
+                - paragraph [ref=e1123]:
+                  - text: Our CSE students (2016-2020) placed in
+                  - strong [ref=e1124]: Amazon
+                  - text: with Chancellor Mam
+                - img "CapGemini Placed CSE Students" [ref=e1125]
+                - paragraph [ref=e1126]:
+                  - text: Our CSE students (2016-2020) placed in
+                  - strong [ref=e1127]: CapGemini
+                  - text: with Chancellor Mam
+                - img "HCL Placed CSE Students" [ref=e1128]
+                - paragraph [ref=e1129]:
+                  - text: Our CSE students (2016-2020) placed in
+                  - strong [ref=e1130]: HCL
+                  - text: with Chancellor Mam
+                - img "HumanResocia Placed CSE Students" [ref=e1131]
+                - paragraph [ref=e1132]:
+                  - text: Our CSE students (2016-2020) placed in
+                  - strong [ref=e1133]: HumanResocia
+                  - text: with Chancellor Mam
+                - img "Siemens Placed CSE Students" [ref=e1134]
+                - paragraph [ref=e1135]:
+                  - text: Our CSE students (2016-2020) placed in
+                  - strong [ref=e1136]: Siemens
+                  - text: with Chancellor Mam
+                - img "TCS Placement" [ref=e1137]
+                - paragraph [ref=e1138]:
+                  - strong [ref=e1139]: TCS Placement
+                  - text: Conducted at our campus on 3rd December, 2018
+                - img "Wipro Placement" [ref=e1140]
+                - paragraph [ref=e1141]:
+                  - strong [ref=e1142]: Wipro Placement
+                  - text: Conducted at our campus on 11th September, 2018
+                - img "CTS PLACEMENT" [ref=e1143]
+                - paragraph [ref=e1144]:
+                  - strong [ref=e1145]: CTS Placement
+                  - text: Conducted at our campus on 26th November, 2018
+                - img "CTS Placement Sep 2018" [ref=e1146]
+                - paragraph [ref=e1147]:
+                  - strong [ref=e1148]: CTS Placement
+                  - text: Conducted at our campus on 8th September, 2018
+                - img "Placed Students of Sathyabama" [ref=e1149]
+                - paragraph [ref=e1150]:
+                  - strong [ref=e1151]: Students placed by our Campus Recruitment
+                - heading "Our Entrepreneurs" [level=3] [ref=e1153]
+                - img "Our Entrepreneurs" [ref=e1154]
+                - paragraph [ref=e1155]
+            - generic [ref=e1156]:
+              - generic [ref=e1157] [cursor=pointer]: Curriculum
+              - generic [ref=e1162]:
+                - paragraph [ref=e1163]:
+                  - strong [ref=e1165]: Highlights of the Course Curriculum
+                - list [ref=e1166]:
+                  - listitem [ref=e1167]: Choice Based Credit System
+                  - listitem [ref=e1168]: Provision to choose Course and Instructor
+                  - listitem [ref=e1169]: Professional Training Courses from first Semester
+                  - listitem [ref=e1170]: Semester Abroad Programme
+                  - listitem [ref=e1171]: Non Credit courses
+                  - listitem [ref=e1172]: Students admitted are from diverse states and culture, with diverse needs
+                  - listitem [ref=e1173]: Orientation/Induction Programmes are conducted for entrants to create awareness
+                  - listitem [ref=e1174]: Special Classes for the slow learners are conducted after the regular hours
+                  - listitem [ref=e1175]: Computer programming classes for Non-computer based Students, Communication or Language Coaching
+                  - listitem [ref=e1176]: Add-on Courses are offered to advanced learners.They are encouraged to Publish papers in indexed conferences/journals
+                  - listitem [ref=e1177]: Apart from regular courses the students are encouraged to pursue certification courses,online courses(NPTEL,SWAYAM)and skill development courses
+                  - listitem [ref=e1178]: Value added Courses,Certification Courses from IBM,Red hat Linux,Oracle,Microsoft,CISCO conducted on weekends
+                  - listitem [ref=e1179]: Students are encouraged to participate in various clubs of SDC
+                  - listitem [ref=e1180]: Civil Service Coaching through Jeppiaar IAS Academy
+                  - listitem [ref=e1181]: Placement Training through Placement cell from first year
+                - paragraph [ref=e1182]:
+                  - link "Click Here to Download" [ref=e1183] [cursor=pointer]:
+                    - /url: https://sist.sathyabama.ac.in/syllabus2019/schoolWiseSyllabus.php?id=1&school=COMPUTING&shortname=soc&regularpt=regular
+            - generic [ref=e1184]:
+              - generic [ref=e1185] [cursor=pointer]: Department International Journal
+              - generic [ref=e1190]:
+                - paragraph [ref=e1191]:
+                  - generic [ref=e1192]:
+                    - text: Our CSE department is proud to share about our International Journal named "
+                    - strong [ref=e1193]: International Journal on Information Sciences & Computing
+                    - text: "\" which provides a platform for research scholars, faculty members, students, and industry people to share their recent innovative ideas and advancements in research. The Journal is purely dedicated to publish only high-quality research papers that provides solution to current research problems in National and International level."
+                - paragraph [ref=e1194]: Click Here to know more about the Journal
+                - paragraph [ref=e1195]:
+                  - link "http://www.journals-sathyabama.com/archives/iisc_vol1.php" [ref=e1196] [cursor=pointer]:
+                    - /url: http://www.journals-sathyabama.com/archives/iisc_vol1.php
+          - generic [ref=e1198]:
+            - heading "Distinguished Alumni" [level=2] [ref=e1199]
+            - generic [ref=e1200]:
+              - generic [ref=e1201]: Mr. Bikram Shivakumar, M.D, Shiva Groups. (1994-1998)
+              - generic [ref=e1205]: Mr.Balraj Kunnath, Director, Microsoft, USA (1991-1995)
+              - generic [ref=e1209]: Mr.Prasan Prabhakar, V.P , CTS (1989-1993)
+              - generic [ref=e1213]: Dr. P. Sakthivel, Professor, Anna University (1988-1992)
+              - generic [ref=e1217]: Ms. Mary Isaac, Engineer, Dell Texas (2005-2009)
+        - generic [ref=e1224]:
+          - generic [ref=e1225]:
+            - generic [ref=e1226]: Dr.L.Lakshmanan
+            - generic [ref=e1227]: Dean-School of Computing
+          - generic [ref=e1228]:
+            - generic [ref=e1229]: "044 - 24503150 Extension: 5201,5941, 5942"
+            - generic [ref=e1230]: dean.computing@sathyabama.ac.in
+  - heading [ref=e1231]:
+    - generic [ref=e1235]:
+      - generic [ref=e1236]:
+        - heading "Connect With Us" [level=3] [ref=e1238]
+        - generic [ref=e1239]:
+          - link "fb" [ref=e1241] [cursor=pointer]:
+            - /url: https://www.facebook.com/SathyabamaOfficial/
+          - link "twit" [ref=e1243] [cursor=pointer]:
+            - /url: https://twitter.com/sathyabamaSIST
+          - link "insta" [ref=e1245] [cursor=pointer]:
+            - /url: https://www.instagram.com/sathyabama.official/
+          - link "linked" [ref=e1247] [cursor=pointer]:
+            - /url: https://www.linkedin.com/school/sathyabama-institute-of-science-&-technology-chennai/
+          - link "youtube" [ref=e1249] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UCkBMqT83pxjwPhh8mUpZ0hQ
+      - generic [ref=e1250]:
+        - heading "Download App" [level=3] [ref=e1251]
+        - link [ref=e1253] [cursor=pointer]:
+          - /url: https://apps.apple.com/in/app/sathyabama-erp/id6467915279
+          - img "app" [ref=e1254]
+        - link [ref=e1256] [cursor=pointer]:
+          - /url: https://play.google.com/store/apps/details?id=app.sathyabama.edu&hl=en_US&pli=1
+          - img "gpay" [ref=e1257]
+  - heading [ref=e1258]:
+    - generic:
+      - generic:
+        - heading "Admission Enquiry" [level=2] [ref=e1259] [cursor=pointer]
+        - generic [ref=e1260]:
+          - paragraph [ref=e1261]
+          - generic:
+            - generic: Name
+            - textbox "Name" [ref=e1262]:
+              - /placeholder: Enter Name
+          - generic:
+            - generic: Email Address
+            - textbox "Email Address" [ref=e1263]
+          - generic:
+            - generic: Mobile Number
+            - textbox "Mobile Number" [ref=e1264]
+          - generic:
+            - generic: State
+            - generic:
+              - combobox "State" [ref=e1265]:
+                - option "Select State" [selected]
+                - option "Andaman and Nicobar"
+                - option "Andhra Pradesh"
+                - option "Arunachal Pradesh"
+                - option "Assam"
+                - option "Bihar"
+                - option "Chandigarh"
+                - option "Chhattisgarh"
+                - option "Dadra And Nagar Haveli"
+                - option "Daman And Diu"
+                - option "Delhi"
+                - option "Goa"
+                - option "Gujarat"
+                - option "Haryana"
+                - option "Himachal Pradesh"
+                - option "Jammu and Kashmir"
+                - option "Jharkhand"
+                - option "Karnataka"
+                - option "Kerala"
+                - option "Lakshadweep"
+                - option "Madhya Pradesh"
+                - option "Maharashtra"
+                - option "Manipur"
+                - option "Meghalaya"
+                - option "Mizoram"
+                - option "Nagaland"
+                - option "Odisha"
+                - option "Puducherry"
+                - option "Punjab"
+                - option "Rajasthan"
+                - option "Sikkim"
+                - option "Tamil Nadu"
+                - option "Telangana"
+                - option "Tripura"
+                - option "Uttar Pradesh"
+                - option "Uttarakhand"
+                - option "West Bengal"
+              - text: 
+          - generic:
+            - generic: City
+            - textbox "City" [ref=e1266]
+          - generic:
+            - generic: Courses
+            - generic:
+              - combobox "Courses" [ref=e1267]:
+                - option "- Select -" [selected]
+                - option "Undergraduate Courses(UG)"
+                - option "-Engineering Courses (B.E. / B.Tech / B.Arch / B.Des)"
+                - option "--B.E - Computer Science and Engineering"
+                - option "--B.E - Computer Science and Engineering with specialization in Artificial Intelligence"
+                - option "--B.E - Computer Science and Engineering with specialization in Internet of Things"
+                - option "--B.E - Computer Science and Engineering with specialization in Data Science"
+                - option "--B.E - Computer Science and Engineering with specialization in Artificial Intelligence and Robotics"
+                - option "--B.E - Computer Science and Engineering with specialization in Artificial Intelligence and Machine Learning"
+                - option "--B.E - Computer Science and Engineering with specialization in Block Chain Technology"
+                - option "--B.E - Computer Science and Engineering with specialization in Cyber Security"
+                - option "--B.E. Computer Science and Business Systems"
+                - option "--B.E - Electrical and Electronics Engineering"
+                - option "--B.E. Electronics and Communication Engineering with Specialization in Data Science"
+                - option "--B.E - Electronics and Communication Engineering"
+                - option "--B.E - Mechanical Engineering"
+                - option "--B.E - Automobile Engineering"
+                - option "--B.E - Mechatronics"
+                - option "--B.E - Aeronautical Engineering"
+                - option "--B.E - Civil Engineering"
+                - option "--B.Tech - Information Technology"
+                - option "--B.Tech. Artificial Intelligence and Data Science"
+                - option "--B.Tech - Chemical Engineering"
+                - option "--B.Tech - BioTechnology"
+                - option "--B.Tech - BioMedical Engineering"
+                - option "--B.Arch - Bachelor of Architecture"
+                - option "--B.Des. - Bachelor of Design"
+                - option "-Engineering Courses (B.E. / B.Tech ) - Part Time"
+                - option "--B.E - Computer Science and Engineering"
+                - option "--B.E - Electrical and Electronics Engineering"
+                - option "--B.E - Electronics and Communication Engineering"
+                - option "--B.E - Mechanical Engineering"
+                - option "--B.E - Civil Engineering"
+                - option "--B.Tech - Chemical Engineering"
+                - option "-Arts & Science Courses"
+                - option "--B.B.A. - Bachelor of Business Administration"
+                - option "--B.Com. - Bachelor of Commerce"
+                - option "--B.Com. - Financial Accounting"
+                - option "--M.Com"
+                - option "--B.Sc. - Visual Communication"
+                - option "--B.Sc - Medical Lab Technology"
+                - option "--B.Sc - Clinical Nutrition and Dietetics"
+                - option "--B.Sc. - Physics"
+                - option "--B.Sc. - Chemistry"
+                - option "--B.Sc. - Computer Science"
+                - option "--B.Sc. - Mathematics"
+                - option "--B.Sc. - BioChemistry"
+                - option "--B.Sc. - Fashion Design"
+                - option "--B.Sc. - BioTechnology"
+                - option "--B.Sc. - MicroBiology"
+                - option "--B.Sc. - Psychology"
+                - option "--B.A. - English"
+                - option "--B.Sc. - Bio Informatics and Data Science"
+                - option "--B.Sc - Computer Science specialization in Artificial Intelligence"
+                - option "--B.Sc - Information Technology"
+                - option "--B.Sc - Data Science"
+                - option "--B.C.A - Bachelor of Computer Applications"
+                - option "--B.Sc - Social Work"
+                - option "--B.Sc Forensic Science"
+                - option "-Law Courses"
+                - option "--B.A. LL.B. (Hons.)"
+                - option "--B.B.A. LL.B. (Hons.)"
+                - option "--B.Com.LL.B. (Hons.)"
+                - option "--LL.B."
+                - option "--LL.M - Constitutional Law and Legal Order"
+                - option "--LL.M - Intellectual Property Laws"
+                - option "--LL.M - Criminal Law"
+                - option "-Pharmacy Courses"
+                - option "--B.Pharm., Bachelor of Pharmacy"
+                - option "--D.Pharm., Diploma in Pharmacy"
+                - option "--Pharm.D - Doctor of Pharmacy"
+                - option "--M.Pharm with Specialization in Pharmaceutics"
+                - option "Post Graduate(PG)"
+                - option "-Engineering Courses"
+                - option "--M.E. Computer Science and Engineering"
+                - option "--M.E. Applied Electronics"
+                - option "--M.E. Computer Aided Design"
+                - option "--M.E. Structural Engineering"
+                - option "--M.E. Power Electronics and Industrial Drives"
+                - option "--M.Tech. Biotechnology"
+                - option "--M.Tech. Medical Instrumentation"
+                - option "--M.Tech. Embedded Systems and IoT"
+                - option "--M.Arch. Sustainable Architecture"
+                - option "--M.Arch. Building Management"
+                - option "-Management Programme"
+                - option "--M.B.A - Master of Business Administration"
+                - option "-Part Time Post Graduate"
+                - option "--M.E. Computer Science and Engineering"
+                - option "--M.E. Applied Electronics"
+                - option "--M.E. Computer Aided Design"
+                - option "--M.E. Structural Engineering"
+                - option "--M.Tech. Medical Instrumentation"
+                - option "--M.Tech. Biotechnology"
+                - option "--M.B.A. Master of Business Administration"
+                - option "-PG Arts & Science Courses Admissions"
+                - option "--M.A - English"
+                - option "--M.Sc - Visual Communication"
+                - option "--M.Sc - Physics"
+                - option "--M.Sc - Mathematics"
+                - option "--M.Sc - Chemistry"
+                - option "--M.Sc - BioInformatics & Data Science"
+                - option "-Research Programmes Admissions"
+                - option "--Ph.D in all Disciplines of Engineering / Technology , Management and Science"
+                - option "Education"
+                - option "-B.A. B.Ed."
+                - option "-B.Sc. B.Ed."
+                - option "Bachelor of Dental Surgery(B.D.S)"
+                - option "-B.D.S - Bachelor of Dental Surgery"
+                - option "Master of Dental Surgery(M.D.S)"
+                - option "-M.D.S - Orthodontics and Dentofacial Orthopedics"
+                - option "-M.D.S - Conservative Dentistry and Endodontics"
+                - option "-M.D.S - Paedodontics and Preventive Dentistry"
+                - option "B.Sc Nursing"
+                - option "-B.Sc. - Bachelor of Science in Nursing"
+                - option "Bachelor of Physiotherapy (B.P.T)"
+                - option "-B.P.T - Bachelor of Physiotherapy"
+              - text: 
+          - generic [ref=e1268] [cursor=pointer]:
+            - checkbox "I agree to receive information regarding my submitted enquiry" [ref=e1269]
+            - text: I agree to receive information regarding my submitted enquiry
+          - group "CAPTCHA":
+            - iframe [ref=e1274]:
+              - generic [ref=f2e2]:
+                - generic [ref=f2e3]:
+                  - checkbox "I'm not a robot" [ref=f2e7]
+                  - generic [aria-hidden] [ref=f2e11]: I'm not a robot
+                - generic [ref=f2e12]: reCAPTCHA
+          - button "Submit" [ref=e1275] [cursor=pointer]
+      - link "." [ref=e1276] [cursor=pointer]:
+        - /url: https://api.whatsapp.com/send/?phone=919600038122&&text=Welcome%20to%20Sathyabama%20Institute%20of%20Science%20and%20Technology
+  - contentinfo [ref=e1277]:
+    - generic [ref=e1279]:
+      - generic [ref=e1282]:
+        - img "logo" [ref=e1284]
+        - paragraph [ref=e1286]: Copyright 2023 © Sathyabama Institute of Science and Technology All rights reserved.
+      - navigation "Main navigation" [ref=e1287]:
+        - heading "Main navigation" [level=2] [ref=e1288]
+        - menu [ref=e1292]:
+          - listitem [ref=e1293]:
+            - link "About Us":
+              - /url: /about-us
+            - menu [ref=e1294]:
+              - listitem [ref=e1295]:
+                - link "Vision and Mission" [ref=e1296] [cursor=pointer]:
+                  - /url: /academics/vision-and-mission
+              - listitem [ref=e1297]:
+                - link "Core Values" [ref=e1298] [cursor=pointer]:
+                  - /url: /core-values
+              - listitem [ref=e1299]:
+                - link "Overview" [ref=e1300] [cursor=pointer]:
+                  - /url: /about-us
+              - listitem [ref=e1301]:
+                - link "Founder Chancellor" [ref=e1302] [cursor=pointer]:
+                  - /url: /about-us/founder-chancellor
+              - listitem [ref=e1303]:
+                - link "Chancellor" [ref=e1304] [cursor=pointer]:
+                  - /url: /about-us/chancellor-president
+              - listitem [ref=e1305]:
+                - link "Vice Chancellor's Desk" [ref=e1306] [cursor=pointer]:
+                  - /url: /about-us/vice-chancellor-desk
+              - listitem [ref=e1307]:
+                - link "Governance" [ref=e1308] [cursor=pointer]:
+                  - /url: /about-us/committee
+              - listitem [ref=e1309]:
+                - link "Evolution" [ref=e1310] [cursor=pointer]:
+                  - /url: /sathyabama_evolution
+              - listitem [ref=e1311]:
+                - link "Accreditation and Accolades" [ref=e1312] [cursor=pointer]:
+                  - /url: /about-us/accreditation-and-accolades
+              - listitem [ref=e1313]:
+                - link "Sustainable Development" [ref=e1314] [cursor=pointer]:
+                  - /url: /Sustainable_Development
+          - listitem [ref=e1315]:
+            - link "Academics":
+              - /url: /academics
+            - menu [ref=e1316]:
+              - listitem [ref=e1317]:
+                - link "Programmes Offered" [ref=e1318] [cursor=pointer]:
+                  - /url: /admissions/programs-offered
+              - listitem [ref=e1319]:
+                - link "Schools" [ref=e1320] [cursor=pointer]:
+                  - /url: /academics/schools
+              - listitem [ref=e1321]:
+                - link "Faculty" [ref=e1322] [cursor=pointer]:
+                  - /url: /faculty_
+              - listitem [ref=e1323]:
+                - link "Academic Regulations" [ref=e1324] [cursor=pointer]:
+                  - /url: ""
+              - listitem [ref=e1325]:
+                - link "Events" [ref=e1326] [cursor=pointer]:
+                  - /url: /events
+              - listitem [ref=e1327]:
+                - link "Library" [ref=e1328] [cursor=pointer]:
+                  - /url: /academics/library
+              - listitem [ref=e1329]:
+                - link "Stakeholders Feedback" [ref=e1330] [cursor=pointer]:
+                  - /url: /stakeholder_feedback
+              - listitem [ref=e1331]:
+                - link "Honoris-Causa" [ref=e1332] [cursor=pointer]:
+                  - /url: https://www.sathyabama.ac.in/academics/awards/honoris-causa
+              - listitem [ref=e1333]:
+                - link "Institutional Development Plan 2026" [ref=e1334] [cursor=pointer]:
+                  - /url: https://sist.sathyabama.ac.in/website/download/Sathyabama%20Institutional%20Development%20Plan_2026-2030.pdf
+          - listitem [ref=e1335]:
+            - link "Admissions":
+              - /url: /admissions
+            - menu [ref=e1336]:
+              - listitem [ref=e1337]:
+                - link "Under Graduate" [ref=e1338] [cursor=pointer]:
+                  - /url: /admissions/under-graduate
+              - listitem [ref=e1339]:
+                - link "Post Graduate" [ref=e1340] [cursor=pointer]:
+                  - /url: /admissions/post-graduate
+              - listitem [ref=e1341]:
+                - link "Online Learning" [ref=e1342] [cursor=pointer]:
+                  - /url: https://sist.sathyabama.ac.in/odl/
+              - listitem [ref=e1343]:
+                - link "FAQ" [ref=e1344] [cursor=pointer]:
+                  - /url: /academics/FAQ
+              - listitem [ref=e1345]:
+                - link "Prospectus" [ref=e1346] [cursor=pointer]:
+                  - /url: https://sist.sathyabama.ac.in/website/download/2026%20-%20PROSPECTUS%20-%20SATHYABAMA%20-%2011.02.2026.pdf
+          - listitem [ref=e1347]:
+            - link "Research":
+              - /url: /research
+            - menu [ref=e1348]:
+              - listitem [ref=e1349]:
+                - link "Ph.D" [ref=e1350] [cursor=pointer]:
+                  - /url: /research/academic-research
+              - listitem [ref=e1351]:
+                - link "Research Centres" [ref=e1352] [cursor=pointer]:
+                  - /url: /research/research-centres
+              - listitem [ref=e1353]:
+                - link "Publications" [ref=e1354] [cursor=pointer]:
+                  - /url: /research/publications
+              - listitem [ref=e1355]:
+                - link "Patents" [ref=e1356] [cursor=pointer]:
+                  - /url: /Patent
+              - listitem [ref=e1357]:
+                - link "Startups" [ref=e1358] [cursor=pointer]:
+                  - /url: /startups
+              - listitem [ref=e1359]:
+                - link "Seed Funding" [ref=e1360] [cursor=pointer]:
+                  - /url: /SeedFunding
+  - generic [ref=e1367]:
+    - paragraph [ref=e1368]:
+      - strong [ref=e1369]: "Last Updated: December,2026 |"
+      - link [ref=e1370] [cursor=pointer]:
+        - /url: https://whatsapp.com/channel/0029VaLK6a1GufIqtuMpI43r
+        - strong [ref=e1371]: JOIN SATHYABAMA WHATSAPP CHANNEL
+      - strong [ref=e1372]
+    - paragraph [ref=e1373]:
+      - link "Disclaimer //" [ref=e1374] [cursor=pointer]:
+        - /url: /disclaimer
+      - link "IQAC" [ref=e1375] [cursor=pointer]:
+        - /url: /academics/iqac
+      - text: //
+      - link "Sustainability Report" [ref=e1376] [cursor=pointer]:
+        - /url: https://www.sathyabama.ac.in/IQAC/SR
+      - text: //
+      - link "Gender Policy" [ref=e1377] [cursor=pointer]:
+        - /url: https://www.sathyabama.ac.in/sites/default/files/2020-12/Gender%20Policy%20%282%29.pdf
+      - text: //
+      - link "Feedback //" [ref=e1378] [cursor=pointer]:
+        - /url: /feedback
+      - link "Privacy Policy //" [ref=e1379] [cursor=pointer]:
+        - /url: /privacy-policy
+      - link "Terms of Use //" [ref=e1380] [cursor=pointer]:
+        - /url: /terms-of-use
+      - link "IT Policy" [ref=e1381] [cursor=pointer]:
+        - /url: /sites/default/files/2021-03/IT%20Policy%20of%20Sathyabama.pdf
+      - text: //
+      - link "Annual Report" [ref=e1382] [cursor=pointer]:
+        - /url: https://www.sathyabama.ac.in/IQAC/ARR
+      - text: //
+      - link "Contact Us" [ref=e1383] [cursor=pointer]:
+        - /url: /contactus
+      - text: //
+      - link "Sitemap" [ref=e1384] [cursor=pointer]:
+        - /url: /SiteMap
+      - text: //
+      - link "Covid-19" [ref=e1385] [cursor=pointer]:
+        - /url: https://sist.sathyabama.ac.in/website/CovidPolicy.pdf
+      - text: //
+      - link "RTI" [ref=e1386] [cursor=pointer]:
+        - /url: /sites/default/files/2022-09/RTIStatutoryDeclaration.pdf
+      - text: //
+      - link "NIRF (E)" [ref=e1387] [cursor=pointer]:
+        - /url: https://sist.sathyabama.ac.in/flipbook/pdfs/web_nirfengineering.html
+      - text: //
+      - link "NIRF (U)" [ref=e1388] [cursor=pointer]:
+        - /url: https://sist.sathyabama.ac.in/flipbook/pdfs/web_nirfoverall.html
+      - text: //
+      - link "Public Self-Disclosure" [ref=e1389] [cursor=pointer]:
+        - /url: https://sist.sathyabama.ac.in/website/md/UGC-Self-Disclosure.pdf
+      - text: //
+      - link "Ranking Data - GRUP" [ref=e1390] [cursor=pointer]:
+        - /url: https://sist.sathyabama.ac.in/website/download/GRUP_data.pdf
+  - navigation "Back to top":
+    - button "Back to top" [ref=e1391] [cursor=pointer]
+  - generic [ref=e1393]:
+    - generic [ref=e1394] [cursor=pointer]
+    - generic [ref=e1396]:
+      - list [ref=e1399] [cursor=pointer]:
+        - listitem [ref=e1400]:
+          - paragraph [ref=e1401]: Welcome to Sathyabama Institute of Science and Technology!
+          - iframe [ref=e1403]:
+            - generic [ref=f3e1]:
+              - generic "YouTube Video Player" [ref=f3e3]
+              - generic [ref=f3e5]:
+                - generic:
+                  - generic:
+                    - generic [ref=f3e6] [cursor=pointer]
+                    - button "Play video" [ref=f3e10] [cursor=pointer]
+                    - button "Hide player controls" [ref=f3e14] [cursor=pointer]
+                    - generic [ref=f3e23]:
+                      - generic [ref=f3e24]:
+                        - link "SATHYABAMA 2026" [ref=f3e25] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=FsOlasKlpOg
+                        - link "Sathyabama Institute of Science and Technology" [ref=f3e26] [cursor=pointer]:
+                          - /url: /channel/UCkBMqT83pxjwPhh8mUpZ0hQ
+                      - generic [ref=f3e28]:
+                        - button [ref=f3e29] [cursor=pointer]:
+                          - img "thumbnail-image" [ref=f3e30]
+                        - generic [ref=f3e32]:
+                          - generic: Sathyabama Institute of Science and Technology
+                          - generic: 39.3K subscribers
+      - generic [ref=e1404] [cursor=pointer]
